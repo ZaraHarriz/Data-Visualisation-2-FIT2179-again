@@ -1,0 +1,1449 @@
+﻿postcode,suburb_name,bom_station,min_temp_c,max_temp_c,long_term_avg_annual_rainfall_mm,climate_zone
+3000,Melbourne,Melbourne (Olympic Park),1.60,39.80,578.30,Temperate
+3003,West Melbourne,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3004,Melbourne (St Kilda Business District),Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3010,University of Melbourne,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3012,West Footscray,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3012,Maidstone,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3012,Kingsville,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3013,Yarraville,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3016,Williamstown,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3016,Williamstown North,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3018,Altona,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3019,Braybrook,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3020,Albion,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3021,Albanvale,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3021,Kealba,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3021,Kings Park,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3023,Ravenhall,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3024,Mambourin,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3024,Manor Lakes,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3024,Mount Cottrell,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3024,Wyndham Vale,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3025,Altona East,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3025,Altona North,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3027,Williams Landing,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3028,Altona Meadows,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3029,Truganina,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3030,Point Cook,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3030,Werribee,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3030,Quandong,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3030,Werribee South,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3031,Kensington,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3032,Maribyrnong,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3032,Travancore,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3033,Keilor East,Melbourne Airport,0,41.5,537.3,Temperate
+3036,Keilor,Melbourne Airport,0,41.5,537.3,Temperate
+3036,Keilor North,Melbourne Airport,0,41.5,537.3,Temperate
+3038,Keilor Downs,Melbourne Airport,0,41.5,537.3,Temperate
+3038,Keilor Lodge,Melbourne Airport,0,41.5,537.3,Temperate
+3038,Watergardens,Melbourne Airport,0,41.5,537.3,Temperate
+3039,Moonee Ponds,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3040,Aberfeldie,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3042,Airport West,Melbourne Airport,0,41.5,537.3,Temperate
+3042,Keilor Park,Melbourne Airport,0,41.5,537.3,Temperate
+3043,Tullamarine,Melbourne Airport,0,41.5,537.3,Temperate
+3045,Melbourne Airport,Melbourne Airport,0,41.5,537.3,Temperate
+3046,Oak Park,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3047,Dallas,Melbourne Airport,0,41.5,537.3,Temperate
+3048,Meadow Heights,Melbourne Airport,0,41.5,537.3,Temperate
+3049,Westmeadows,Melbourne Airport,0,41.5,537.3,Temperate
+3051,North Melbourne,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3052,Melbourne University,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3054,Princes Hill,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3055,Moonee Vale,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3055,Moreland West,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3058,Merlynston,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3058,Moreland,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3064,Craigieburn,Melbourne Airport,0,41.5,537.3,Temperate
+3064,Kalkallo,Melbourne Airport,0,41.5,537.3,Temperate
+3064,Mickleham,Melbourne Airport,0,41.5,537.3,Temperate
+3067,Abbotsford,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3070,Northcote,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3071,Thornbury,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3072,Northland Centre,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3072,Preston,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3072,Preston South,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3072,Preston West,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3074,Thomastown,Melbourne Airport,0,41.5,537.3,Temperate
+3078,Alphington,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3083,Kingsbury,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3084,Viewbank,Viewbank,-1.3,40.9,679.5,Temperate
+3085,Macleod,Viewbank,-1.3,40.9,679.5,Temperate
+3085,Macleod West,Viewbank,-1.3,40.9,679.5,Temperate
+3087,Watsonia,Viewbank,-1.3,40.9,679.5,Temperate
+3087,Watsonia North,Viewbank,-1.3,40.9,679.5,Temperate
+3088,Briar Hill,Viewbank,-1.3,40.9,679.5,Temperate
+3090,Plenty,Viewbank,-1.3,40.9,679.5,Temperate
+3091,Yarrambat,Viewbank,-1.3,40.9,679.5,Temperate
+3093,Lower Plenty,Viewbank,-1.3,40.9,679.5,Temperate
+3094,Montmorency,Viewbank,-1.3,40.9,679.5,Temperate
+3096,Wattle Glen,Viewbank,-1.3,40.9,679.5,Temperate
+3097,Kangaroo Ground,Viewbank,-1.3,40.9,679.5,Temperate
+3097,Watsons Creek,Viewbank,-1.3,40.9,679.5,Temperate
+3099,Cottles Bridge,Viewbank,-1.3,40.9,679.5,Temperate
+3099,Nutfield,Viewbank,-1.3,40.9,679.5,Temperate
+3101,Kew,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3102,Kew East,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3113,Warrandyte,Viewbank,-1.3,40.9,679.5,Temperate
+3113,Warrandyte South,Viewbank,-1.3,40.9,679.5,Temperate
+3115,Wonga Park,Viewbank,-1.3,40.9,679.5,Temperate
+3121,Cremorne,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3124,Middle Camberwell,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3127,Mont Albert,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3128,Box Hill,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3128,Box Hill South,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3129,Box Hill North,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3129,Kerrimuir,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3129,Mont Albert North,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3130,Blackburn,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3130,Blackburn North,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3130,Blackburn South,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3131,Nunawading,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3132,Mitcham,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3132,Mitcham North,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3132,Rangeview,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3133,Vermont,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3133,Vermont South,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3134,Warranwood,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3134,Warrandyte South,Viewbank,-1.3,40.9,679.5,Temperate
+3136,Croydon,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3136,Croydon Hills,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3136,Croydon North,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3136,Croydon South,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3137,Kilsyth,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3137,Kilsyth South,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3138,Mooroolbark,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3139,Wandin East,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3139,Wandin North,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3139,Woori Yallock,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3139,Yellingbo,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3142,Toorak,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3144,Kooyong,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3144,Malvern,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3145,Darling,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3145,Malvern East,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3145,Wattletree Road PO,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3149,Mount Waverley,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3150,Wheelers Hill,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3152,Knox City Centre,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3152,Wantirna,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3152,Wantirna South,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3154,The Basin,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3155,Boronia,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3156,Lysterfield,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3156,Lysterfield South,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3156,Mountain Gate,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3156,Upper Ferntree Gully,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3158,Upwey,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3159,Menzies Creek,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3163,Carnegie,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3163,Murrumbeena,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3164,Dandenong South,Moorabbin Airport,-0.7,41,704.5,Temperate
+3165,Bentleigh East,Moorabbin Airport,-0.7,41,704.5,Temperate
+3166,Oakleigh,Moorabbin Airport,-0.7,41,704.5,Temperate
+3166,Oakleigh East,Moorabbin Airport,-0.7,41,704.5,Temperate
+3167,Oakleigh South,Moorabbin Airport,-0.7,41,704.5,Temperate
+3168,Notting Hill,Moorabbin Airport,-0.7,41,704.5,Temperate
+3170,Mulgrave,Moorabbin Airport,-0.7,41,704.5,Temperate
+3173,Keysborough,Moorabbin Airport,-0.7,41,704.5,Temperate
+3175,Dandenong,Moorabbin Airport,-0.7,41,704.5,Temperate
+3175,Dandenong East,Moorabbin Airport,-0.7,41,704.5,Temperate
+3175,Dandenong North,Moorabbin Airport,-0.7,41,704.5,Temperate
+3175,Dandenong South,Moorabbin Airport,-0.7,41,704.5,Temperate
+3180,Knoxfield,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3181,Prahran,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3181,Prahran East,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3181,Windsor,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3186,Brighton,Moorabbin Airport,-0.7,41,704.5,Temperate
+3186,Were Street PO,Moorabbin Airport,-0.7,41,704.5,Temperate
+3187,Brighton East,Moorabbin Airport,-0.7,41,704.5,Temperate
+3187,North Road,Moorabbin Airport,-0.7,41,704.5,Temperate
+3189,Moorabbin,Moorabbin Airport,-0.7,41,704.5,Temperate
+3189,Moorabbin East,Moorabbin Airport,-0.7,41,704.5,Temperate
+3193,Black Rock,Moorabbin Airport,-0.7,41,704.5,Temperate
+3193,Black Rock North,Moorabbin Airport,-0.7,41,704.5,Temperate
+3193,Cromer,Moorabbin Airport,-0.7,41,704.5,Temperate
+3194,Mentone,Moorabbin Airport,-0.7,41,704.5,Temperate
+3194,Mentone East,Moorabbin Airport,-0.7,41,704.5,Temperate
+3194,Moorabbin Airport,Moorabbin Airport,-0.7,41,704.5,Temperate
+3195,Braeside,Moorabbin Airport,-0.7,41,704.5,Temperate
+3195,Mordialloc,Moorabbin Airport,-0.7,41,704.5,Temperate
+3195,Waterways,Moorabbin Airport,-0.7,41,704.5,Temperate
+3196,Bonbeach,Moorabbin Airport,-0.7,41,704.5,Temperate
+3199,Karingal Centre,Moorabbin Airport,-0.7,41,704.5,Temperate
+3204,McKinnon,Moorabbin Airport,-0.7,41,704.5,Temperate
+3204,Ormond,Moorabbin Airport,-0.7,41,704.5,Temperate
+3205,South Melbourne,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3206,Albert Park,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3206,Middle Park,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3207,Port Melbourne,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3212,Lara,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3212,Point Wilson,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3213,Anakie,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3213,Moorabool,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3213,Lovely Banks,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3214,North Shore,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3215,North Geelong,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3216,Marshall,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3216,Wandana Heights,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3216,Waurn Ponds,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3218,Manifold Heights,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3218,Murgheboluc,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3219,Breakwater,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3219,Thomson,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3219,Whittington,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3220,Geelong,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3222,Curlewis,Avalon Airport,-1.4,42.1,452.1,Temperate
+3222,Mannerim,Avalon Airport,-1.4,42.1,452.1,Temperate
+3222,Marcus Hill,Avalon Airport,-1.4,42.1,452.1,Temperate
+3222,Wallington,Avalon Airport,-1.4,42.1,452.1,Temperate
+3223,Portarlington,Avalon Airport,-1.4,42.1,452.1,Temperate
+3224,Leopold,Avalon Airport,-1.4,42.1,452.1,Temperate
+3224,Moolap,Avalon Airport,-1.4,42.1,452.1,Temperate
+3225,Point Lonsdale,Avalon Airport,-1.4,42.1,452.1,Temperate
+3225,Queenscliff,Avalon Airport,-1.4,42.1,452.1,Temperate
+3226,Ocean Grove,Avalon Airport,-1.4,42.1,452.1,Temperate
+3227,Breamlea,Avalon Airport,-1.4,42.1,452.1,Temperate
+3228,Jan Juc,Avalon Airport,-1.4,42.1,452.1,Temperate
+3228,Torquay,Avalon Airport,-1.4,42.1,452.1,Temperate
+3230,Anglesea,Aireys Inlet,3.8,40.5,624.7,Temperate
+3231,Aireys Inlet,Aireys Inlet,3.8,40.5,624.7,Temperate
+3231,Moggs Creek,Aireys Inlet,3.8,40.5,624.7,Temperate
+3232,Lorne,Aireys Inlet,3.8,40.5,624.7,Temperate
+3233,Apollo Bay,Cape Otway Lighthouse,4,38.6,893.7,Temperate
+3233,Marengo,Cape Otway Lighthouse,4,38.6,893.7,Temperate
+3234,Kennett River,Cape Otway Lighthouse,4,38.6,893.7,Temperate
+3234,Wongarra,Cape Otway Lighthouse,4,38.6,893.7,Temperate
+3234,Wye River,Cape Otway Lighthouse,4,38.6,893.7,Temperate
+3235,Boonah,Aireys Inlet,3.8,40.5,624.7,Temperate
+3235,Deans Marsh,She Oaks,-1.9,40,503.2,Temperate
+3236,Mount Sabine,She Oaks,-1.9,40,503.2,Temperate
+3237,Aire Valley,Aireys Inlet,3.8,40.5,624.7,Temperate
+3237,Wattle Hill,Cape Otway Lighthouse,4,38.6,893.7,Temperate
+3237,Weeaproinah,Cape Otway Lighthouse,4,38.6,893.7,Temperate
+3237,Wyelangta,Cape Otway Lighthouse,4,38.6,893.7,Temperate
+3237,Yulong,Cape Otway Lighthouse,4,38.6,893.7,Temperate
+3238,Johanna,Cape Otway Lighthouse,4,38.6,893.7,Temperate
+3239,Carlisle River,She Oaks,-1.9,40,503.2,Temperate
+3239,Kennedys Creek,Cape Otway Lighthouse,4,38.6,893.7,Temperate
+3240,Modewarre,She Oaks,-1.9,40,503.2,Temperate
+3240,Mount Moriac,She Oaks,-1.9,40,503.2,Temperate
+3241,Ombersley,She Oaks,-1.9,40,503.2,Temperate
+3241,Wensleydale,She Oaks,-1.9,40,503.2,Temperate
+3241,Winchelsea,She Oaks,-1.9,40,503.2,Temperate
+3241,Winchelsea South,She Oaks,-1.9,40,503.2,Temperate
+3241,Wurdiboluc,She Oaks,-1.9,40,503.2,Temperate
+3242,Birregurra,She Oaks,-1.9,40,503.2,Temperate
+3243,Murroon,She Oaks,-1.9,40,503.2,Temperate
+3243,Warncoort,She Oaks,-1.9,40,503.2,Temperate
+3243,Whororel,She Oaks,-1.9,40,503.2,Temperate
+3249,Alvie,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3249,Corunnun,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3249,Kawarren,She Oaks,-1.9,40,503.2,Temperate
+3249,Larpernt,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3249,Ondit,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3249,Pirron Yallock,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3249,Pomborneit East,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3249,Warrion,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3249,Wool Wool,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3250,Colac,She Oaks,-1.9,40,503.2,Temperate
+3251,Cundare,She Oaks,-1.9,40,503.2,Temperate
+3251,Cundare North,She Oaks,-1.9,40,503.2,Temperate
+3251,Weering,She Oaks,-1.9,40,503.2,Temperate
+3254,Cororooke,She Oaks,-1.9,40,503.2,Temperate
+3260,Bookaar,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3260,Bostocks Creek,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3260,Kariah,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3260,Koallah,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3260,Pomborneit,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3260,Pomborneit North,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3260,Weerite,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3265,Boorcan,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3265,Cudgee,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3265,Kolora,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3265,Laang,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3265,The Sisters,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3266,Jancourt,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3266,Jancourt East,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3268,Cowleys Creek,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3268,Curdies River,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3268,Curdievale,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3268,Nullawarre,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3268,Nullawarre North,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3268,The Cove,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3268,Timboon,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3268,Timboon West,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3269,Port Campbell,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3269,Princetown,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3269,Waarre,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3271,Darlington,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3271,Pura Pura,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3272,Mortlake,Mortlake Racecourse,-1.1,40.7,616.5,Temperate
+3272,Woorndoo,Mortlake Racecourse,-1.1,40.7,616.5,Temperate
+3273,Noorat,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3274,Noorat East,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3275,Mailors Flat,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3276,Minjah,Port Fairy AWS,0.9,39,677.4,Temperate
+3276,Woolsthorpe,Port Fairy AWS,0.9,39,677.4,Temperate
+3277,Allansford,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3277,Mepunga,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3277,Mepunga East,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3277,Mepunga West,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3277,Nullawarre,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3278,Purnim,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3278,Purnim West,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3279,Wangoom,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3280,Warrnambool,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3281,Winslow,Port Fairy AWS,0.9,39,677.4,Temperate
+3281,Woodford,Port Fairy AWS,0.9,39,677.4,Temperate
+3282,Koroit,Port Fairy AWS,0.9,39,677.4,Temperate
+3283,Crossley,Port Fairy AWS,0.9,39,677.4,Temperate
+3283,Killarney,Port Fairy AWS,0.9,39,677.4,Temperate
+3283,Kirkstall,Port Fairy AWS,0.9,39,677.4,Temperate
+3283,Tower Hill,Port Fairy AWS,0.9,39,677.4,Temperate
+3283,Warrong,Port Fairy AWS,0.9,39,677.4,Temperate
+3283,Yangery,Port Fairy AWS,0.9,39,677.4,Temperate
+3283,Yarpturk,Port Fairy AWS,0.9,39,677.4,Temperate
+3284,Port Fairy,Port Fairy AWS,0.9,39,677.4,Temperate
+3284,Orford,Port Fairy AWS,0.9,39,677.4,Temperate
+3285,Toolong,Port Fairy AWS,0.9,39,677.4,Temperate
+3285,Tyrendarra,Portland Airport,0.3,37.2,839.2,Temperate
+3285,Tyrendarra East,Portland Airport,0.3,37.2,839.2,Temperate
+3285,Yambuk,Portland Airport,0.3,37.2,839.2,Temperate
+3286,Knebsworth,Portland Airport,0.3,37.2,839.2,Temperate
+3286,Macarthur,Portland Airport,0.3,37.2,839.2,Temperate
+3286,Warrabkook,Portland Airport,0.3,37.2,839.2,Temperate
+3287,Minhamite,Portland Airport,0.3,37.2,839.2,Temperate
+3289,Panmure,Port Fairy AWS,0.9,39,677.4,Temperate
+3289,Purdeet,Port Fairy AWS,0.9,39,677.4,Temperate
+3294,Karabeal,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3294,Mirranatwa,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3294,Moutajup,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3294,Victoria Point,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3294,Victoria Valley,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3294,Woodhouse,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3301,Bochara,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3301,Croxton East,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3301,Morgiana,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3301,Wannon,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3301,Yatchaw,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3301,Yulecart,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3302,Branxholme,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3303,Breakaway Creek,Portland Airport,0.3,37.2,839.2,Temperate
+3303,Lake Condah,Portland Airport,0.3,37.2,839.2,Temperate
+3303,Wallacedale,Portland Airport,0.3,37.2,839.2,Temperate
+3304,Dartmoor,Dartmoor,-1.4,39.7,730.5,Temperate
+3304,Lyons,Dartmoor,-1.4,39.7,730.5,Temperate
+3304,Milltown,Dartmoor,-1.4,39.7,730.5,Temperate
+3304,Mumbannar,Dartmoor,-1.4,39.7,730.5,Temperate
+3304,Winnap,Dartmoor,-1.4,39.7,730.5,Temperate
+3305,Allestree,Portland Airport,0.3,37.2,839.2,Temperate
+3305,Ambergate,Portland Airport,0.3,37.2,839.2,Temperate
+3305,Bolwarra,Portland Airport,0.3,37.2,839.2,Temperate
+3305,Mount Richmond,Portland Airport,0.3,37.2,839.2,Temperate
+3305,Portland,Portland Airport,0.3,37.2,839.2,Temperate
+3305,Portland North,Portland Airport,0.3,37.2,839.2,Temperate
+3305,Portland West,Portland Airport,0.3,37.2,839.2,Temperate
+3310,Merino,Dartmoor,-1.4,39.7,730.5,Temperate
+3312,Glenelg,Casterton,-1.8,40.8,649.8,Temperate
+3312,Lake Mundi,Casterton,-1.8,40.8,649.8,Temperate
+3312,Poolaijelo,Casterton,-1.8,40.8,649.8,Temperate
+3312,Powers Creek,Casterton,-1.8,40.8,649.8,Temperate
+3312,Wando Bridge,Casterton,-1.8,40.8,649.8,Temperate
+3312,Wando Vale,Casterton,-1.8,40.8,649.8,Temperate
+3312,Warrock,Casterton,-1.8,40.8,649.8,Temperate
+3314,Mooralla,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3315,Culla,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3315,Konongwootong,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3315,Muntham,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3315,Melville Forest,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3315,Wootong Vale,Hamilton Airport,-1.1,40.7,616.5,Temperate
+3318,Kadnook,Casterton,-1.8,40.8,649.8,Temperate
+3318,Langkoop,Casterton,-1.8,40.8,649.8,Temperate
+3318,Ullswater,Casterton,-1.8,40.8,649.8,Temperate
+3321,Wingeel,She Oaks,-1.9,40,503.2,Temperate
+3322,Cressy,She Oaks,-1.9,40,503.2,Temperate
+3323,Foxhow,She Oaks,-1.9,40,503.2,Temperate
+3324,Mingay,She Oaks,-1.9,40,503.2,Temperate
+3324,Mount Bute,She Oaks,-1.9,40,503.2,Temperate
+3325,Vite Vite,She Oaks,-1.9,40,503.2,Temperate
+3325,Vite Vite North,She Oaks,-1.9,40,503.2,Temperate
+3328,Derrinallum,She Oaks,-1.9,40,503.2,Temperate
+3329,Glenormiston South,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3329,Noorat,Warrnambool Airport NDB,-1.5,40.1,730.3,Temperate
+3331,Maude,She Oaks,-1.9,40,503.2,Temperate
+3332,Lethbridge,She Oaks,-1.9,40,503.2,Temperate
+3333,Meredith,She Oaks,-1.9,40,503.2,Temperate
+3334,Cargerie,She Oaks,-1.9,40,503.2,Temperate
+3334,Morrisons,She Oaks,-1.9,40,503.2,Temperate
+3334,Mount Doran,She Oaks,-1.9,40,503.2,Temperate
+3335,Bonnie Brook,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3335,Plumpton,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3335,Thornhill Park,Laverton RAAF,-0.3,42.1,534.2,Temperate
+3336,Aintree,Melbourne Airport,0,41.5,537.3,Temperate
+3336,Deanside,Melbourne Airport,0,41.5,537.3,Temperate
+3337,Kurunjang,Melbourne Airport,0,41.5,537.3,Temperate
+3337,Melton,Melbourne Airport,0,41.5,537.3,Temperate
+3337,Melton West,Melbourne Airport,0,41.5,537.3,Temperate
+3337,Toolern Vale,Melbourne Airport,0,41.5,537.3,Temperate
+3338,Melton South,Melbourne Airport,0,41.5,537.3,Temperate
+3338,Weir Views,Melbourne Airport,0,41.5,537.3,Temperate
+3340,Darley,Melbourne Airport,0,41.5,537.3,Temperate
+3340,Maddingley,Melbourne Airport,0,41.5,537.3,Temperate
+3340,Merrimu,Melbourne Airport,0,41.5,537.3,Temperate
+3342,Blakeville,Melbourne Airport,0,41.5,537.3,Temperate
+3342,Mount Wallace,Melbourne Airport,0,41.5,537.3,Temperate
+3350,Alfredton,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3350,Lake Wendouree,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3350,Mount Clear,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3350,Mount Helen,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3350,Redan,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3351,Bo Peep,Ararat Prison,-4,39.2,583.7,Cool
+3351,Lake Bolac,Ararat Prison,-4,39.2,583.7,Cool
+3351,Mininera,Ararat Prison,-4,39.2,583.7,Cool
+3351,Mount Emu,Ararat Prison,-4,39.2,583.7,Cool
+3351,Wallinduc,Ararat Prison,-4,39.2,583.7,Cool
+3351,Westmere,Westmere,-2.7,40.8,513.7,Cool
+3352,Addington,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Blowhard,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Bolwarrah,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Bonshaw,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Brewster,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Lal Lal,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Langi Kal Kal,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Magpie,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Millbrook,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Miners Rest,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Mount Bolton,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Mount Egerton,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Mount Mercer,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Mount Rowan,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Pootilla,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Waubra,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Werneth,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Windermere,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Wallace,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3352,Warrenheip,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3355,Lake Gardens,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3355,Mitchell Park,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3355,Wendouree,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3355,Wendouree Village,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3356,Delacombe,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3356,Sebastopol,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3358,Winter Valley,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3360,Mannibadar,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3360,Pittong,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3360,Willowvale,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3361,Bradvale,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3363,Blampied,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3363,Creswick,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3363,Creswick North,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3363,Dean,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3363,Mount Beckworth,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3364,Allendale,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3364,Joyces Creek,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3364,Kooroocheang,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3364,Mount Prospect,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3364,Wemyss,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3364,Werneth,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3370,Mount Cameron,Maryborough,-1.6,40.2,526.7,Temperate
+3370,Ullina,Maryborough,-1.6,40.2,526.7,Temperate
+3371,Amherst,Maryborough,-1.6,40.2,526.7,Temperate
+3371,Mount Glasgow,Maryborough,-1.6,40.2,526.7,Temperate
+3371,Red Lion,Maryborough,-1.6,40.2,526.7,Temperate
+3373,Lake Goldsmith,Ararat Prison,-4,39.2,583.7,Cool
+3373,Lake Wongan,Ararat Prison,-4,39.2,583.7,Cool
+3373,Main Lead,Ararat Prison,-4,39.2,583.7,Cool
+3373,Mena Park,Ararat Prison,-4,39.2,583.7,Cool
+3373,Waterloo,Ararat Prison,-4,39.2,583.7,Cool
+3373,Cross Roads,Ararat Prison,-4,39.2,583.7,Cool
+3373,Raglan,Ararat Prison,-4,39.2,583.7,Cool
+3373,Trawool,Maryborough,-1.6,40.2,526.7,Temperate
+3377,Crowlands,Stawell Aerodrome,39.8,-2,474,Temperate
+3377,Langi Logan,Stawell Aerodrome,39.8,-2,474,Temperate
+3377,Maroona,Stawell Aerodrome,39.8,-2,474,Temperate
+3377,Mount Cole,Stawell Aerodrome,39.8,-2,474,Temperate
+3377,Mount Cole Creek,Stawell Aerodrome,39.8,-2,474,Temperate
+3377,Norval,Stawell Aerodrome,39.8,-2,474,Temperate
+3377,Warrak,Stawell Aerodrome,39.8,-2,474,Temperate
+3377,Yalla-Y-Poora,Stawell Aerodrome,39.8,-2,474,Temperate
+3378,Bowenvale,Ararat Prison,-4,39.2,583.7,Cool
+3379,Bornes Hill,Stawell Aerodrome,39.8,-2,474,Temperate
+3379,Mafeking,Stawell Aerodrome,39.8,-2,474,Temperate
+3379,Wickliffe,Stawell Aerodrome,39.8,-2,474,Temperate
+3379,Willaura,Stawell Aerodrome,39.8,-2,474,Temperate
+3379,Willaura North,Stawell Aerodrome,39.8,-2,474,Temperate
+3381,Black Range,Stawell Aerodrome,39.8,-2,474,Temperate
+3381,Lake Fyans,Stawell Aerodrome,39.8,-2,474,Temperate
+3381,Lake Lonsdale,Stawell Aerodrome,39.8,-2,474,Temperate
+3381,Mokepilly,Stawell Aerodrome,39.8,-2,474,Temperate
+3381,Mount Dryden,Stawell Aerodrome,39.8,-2,474,Temperate
+3381,Pomonal,Stawell Aerodrome,39.8,-2,474,Temperate
+3384,Joel Joel,Stawell Aerodrome,39.8,-2,474,Temperate
+3384,Joel South,Stawell Aerodrome,39.8,-2,474,Temperate
+3384,Landsborough,Stawell Aerodrome,39.8,-2,474,Temperate
+3384,Tulkara,Stawell Aerodrome,39.8,-2,474,Temperate
+3384,Wattle Creek,Stawell Aerodrome,39.8,-2,474,Temperate
+3385,Dadswells Bridge,Stawell Aerodrome,39.8,-2,474,Temperate
+3385,Lubeck,Stawell Aerodrome,39.8,-2,474,Temperate
+3385,Wal Wal,Stawell Aerodrome,39.8,-2,474,Temperate
+3387,Bolangum,Stawell Aerodrome,39.8,-2,474,Temperate
+3387,Kanya,Stawell Aerodrome,39.8,-2,474,Temperate
+3387,Marnoo,Stawell Aerodrome,39.8,-2,474,Temperate
+3387,Marnoo West,Stawell Aerodrome,39.8,-2,474,Temperate
+3387,Morrl Morrl,Stawell Aerodrome,39.8,-2,474,Temperate
+3387,Wallaloo,Stawell Aerodrome,39.8,-2,474,Temperate
+3387,Wallaloo East,Stawell Aerodrome,39.8,-2,474,Temperate
+3390,Kewell,Longerenong,-3.8,42.5,416.5,Arid
+3390,Murtoa,Longerenong,-3.8,42.5,416.5,Arid
+3392,Boolite,Longerenong,-3.8,42.5,416.5,Arid
+3392,Minyip,Longerenong,-3.8,42.5,416.5,Arid
+3393,Crymelon,Longerenong,-3.8,42.5,416.5,Arid
+3393,Kellalac,Kellalac (Warracknabeal Airport),-3.1,43,289.6,Arid
+3393,Lah,Longerenong,-3.8,42.5,416.5,Arid
+3393,Warracknabeal,Kellalac (Warracknabeal Airport),-3.1,43,289.6,Arid
+3393,Wilkur,Longerenong,-3.8,42.5,416.5,Arid
+3393,Willenabrina,Longerenong,-3.8,42.5,416.5,Arid
+3395,Kenmare,Kellalac (Warracknabeal Airport),-3.1,43,289.6,Arid
+3401,Blackheath,Longerenong,-3.8,42.5,416.5,Arid
+3401,Dadswells Bridge,Stawell Aerodrome,39.8,-2,474,Temperate
+3401,Jung,Longerenong,-3.8,42.5,416.5,Arid
+3401,Kalkee,Longerenong,-3.8,42.5,416.5,Arid
+3401,Kanagulk,Kanagulk, ,,,Temperate
+3401,Karnak,Longerenong,-3.8,42.5,416.5,Arid
+3401,Laharum,Longerenong,-3.8,42.5,416.5,Arid
+3401,Lower Norton,Longerenong,-3.8,42.5,416.5,Arid
+3401,McKenzie Creek,Longerenong,-3.8,42.5,416.5,Arid
+3401,Mockinya,Longerenong,-3.8,42.5,416.5,Arid
+3401,Murra Warra,Longerenong,-3.8,42.5,416.5,Arid
+3401,Nurcoung,Longerenong,-3.8,42.5,416.5,Arid
+3401,Nurrabiel,Longerenong,-3.8,42.5,416.5,Arid
+3401,Quantong,Longerenong,-3.8,42.5,416.5,Arid
+3401,Toolondo,Longerenong,-3.8,42.5,416.5,Arid
+3401,Vectis,Longerenong,-3.8,42.5,416.5,Arid
+3401,Wail,Longerenong,-3.8,42.5,416.5,Arid
+3401,Wallup,Longerenong,-3.8,42.5,416.5,Arid
+3401,Wartook,Longerenong,-3.8,42.5,416.5,Arid
+3401,Wonwondah,Longerenong,-3.8,42.5,416.5,Arid
+3401,Zumsteins,Longerenong,-3.8,42.5,416.5,Arid
+3407,Vasey,Longerenong,-3.8,42.5,416.5,Arid
+3409,Jilpanger,Longerenong,-3.8,42.5,416.5,Arid
+3409,Miga Lake,Longerenong,-3.8,42.5,416.5,Arid
+3409,Mitre,Longerenong,-3.8,42.5,416.5,Arid
+3409,Tooan,Longerenong,-3.8,42.5,416.5,Arid
+3409,Wombelano,Longerenong,-3.8,42.5,416.5,Arid
+3413,Minimay,Nhill Aerodrome,-0.9,42.4,337,Arid
+3414,Antwerp,Nhill Aerodrome,-0.9,42.4,337,Arid
+3418,Kiata,Nhill Aerodrome,-0.9,42.4,337,Arid
+3418,Lorquon,Nhill Aerodrome,-0.9,42.4,337,Arid
+3418,Yanac,Nhill Aerodrome,-0.9,42.4,337,Arid
+3419,Kaniva,Nhill Aerodrome,-0.9,42.4,337,Arid
+3423,Jeparit,Nhill Aerodrome,-0.9,42.4,337,Arid
+3424,Albacutya,Walpeup Research,-0.1,43.7,330.7,Arid
+3424,Rainbow,Walpeup Research,-0.1,43.7,330.7,Arid
+3424,Yaapeet,Walpeup Research,-0.1,43.7,330.7,Arid
+3429,Wildwood,Melbourne Airport,0,41.5,537.3,Temperate
+3432,Bolinda,Melbourne Airport,0,41.5,537.3,Temperate
+3433,Monegeetta,Melbourne Airport,0,41.5,537.3,Temperate
+3434,Kerrie,Melbourne Airport,0,41.5,537.3,Temperate
+3435,Lancefield,Melbourne Airport,0,41.5,537.3,Temperate
+3435,Nulla Vale,Melbourne Airport,0,41.5,537.3,Temperate
+3440,Macedon,Melbourne Airport,0,41.5,537.3,Temperate
+3441,Mount Macedon,Melbourne Airport,0,41.5,537.3,Temperate
+3442,Woodend,Melbourne Airport,0,41.5,537.3,Temperate
+3442,Woodend North,Melbourne Airport,0,41.5,537.3,Temperate
+3444,Kyneton,Redesdale,-3.2,40.7,578.1,Cool
+3444,Kyneton South,Redesdale,-3.2,40.7,578.1,Cool
+3444,Langley,Redesdale,-3.2,40.7,578.1,Cool
+3444,Lyal,Redesdale,-3.2,40.7,578.1,Cool
+3444,Metcalfe East,Redesdale,-3.2,40.7,578.1,Cool
+3444,Mia Mia,Redesdale,-3.2,40.7,578.1,Cool
+3444,Pipers Creek,Redesdale,-3.2,40.7,578.1,Cool
+3444,Redesdale,Redesdale,-3.2,40.7,578.1,Cool
+3444,Tylden,Redesdale,-3.2,40.7,578.1,Cool
+3444,Tylden South,Redesdale,-3.2,40.7,578.1,Cool
+3446,Malmsbury,Redesdale,-3.2,40.7,578.1,Cool
+3448,Metcalfe,Redesdale,-3.2,40.7,578.1,Cool
+3450,Moonlight Flat,Redesdale,-3.2,40.7,578.1,Cool
+3451,McKenzie Hill,Redesdale,-3.2,40.7,578.1,Cool
+3451,Muckleford,Redesdale,-3.2,40.7,578.1,Cool
+3451,Vaughan,Redesdale,-3.2,40.7,578.1,Cool
+3451,Yapeen,Redesdale,-3.2,40.7,578.1,Cool
+3453,Ravenswood,Bendigo Airport,-2.4,40.9,510.7,Cool
+3453,Ravenswood South,Bendigo Airport,-2.4,40.9,510.7,Cool
+3458,Blackwood,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3458,Lerderderg,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3458,North Blackwood,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3458,Trentham,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3458,Trentham East,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3460,Daylesford,Redesdale,-3.2,40.7,578.1,Cool
+3461,Leonards Hill,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3461,Lyonville,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3461,Mount Franklin,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3461,Porcupine Ridge,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3461,Wheatsheaf,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3461,Yandoit,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3461,Yandoit Hills,Ballarat Aerodrome,-4.4,39,685.6,Cool
+3462,Muckleford South,Bendigo Airport,-2.4,40.9,510.7,Cool
+3462,Welshmans Reef,Bendigo Airport,-2.4,40.9,510.7,Cool
+3463,Bradford,Maryborough,-1.6,40.2,526.7,Temperate
+3463,Laanecoorie,Maryborough,-1.6,40.2,526.7,Temperate
+3463,Maldon,Bendigo Airport,-2.4,40.9,510.7,Cool
+3463,Nuggetty,Maryborough,-1.6,40.2,526.7,Temperate
+3463,Walmer,Bendigo Airport,-2.4,40.9,510.7,Cool
+3463,Woodstock West,Bendigo Airport,-2.4,40.9,510.7,Cool
+3464,Carisbrook,Maryborough,-1.6,40.2,526.7,Temperate
+3465,Adelaide Lead,Maryborough,-1.6,40.2,526.7,Temperate
+3465,Alma,Maryborough,-1.6,40.2,526.7,Temperate
+3465,Bowenvale,Maryborough,-1.6,40.2,526.7,Temperate
+3465,Bung Bong,Maryborough,-1.6,40.2,526.7,Temperate
+3465,Cotswold,Maryborough,-1.6,40.2,526.7,Temperate
+3465,Craigie,Maryborough,-1.6,40.2,526.7,Temperate
+3465,Daisy Hill,Maryborough,-1.6,40.2,526.7,Temperate
+3465,Majorca,Maryborough,-1.6,40.2,526.7,Temperate
+3465,Maryborough,Maryborough,-1.6,40.2,526.7,Temperate
+3465,Moolort,Maryborough,-1.6,40.2,526.7,Temperate
+3465,Moonlight Flat,Maryborough,-1.6,40.2,526.7,Temperate
+3465,Timor,Maryborough,-1.6,40.2,526.7,Temperate
+3465,Timor West,Maryborough,-1.6,40.2,526.7,Temperate
+3465,Wareek,Maryborough,-1.6,40.2,526.7,Temperate
+3468,Amphitheatre,Maryborough,-1.6,40.2,526.7,Temperate
+3468,Mount Lonarch,Maryborough,-1.6,40.2,526.7,Temperate
+3472,McIntyre,Maryborough,-1.6,40.2,526.7,Temperate
+3472,Moliagul,Maryborough,-1.6,40.2,526.7,Temperate
+3472,Mount Hooghly,Maryborough,-1.6,40.2,526.7,Temperate
+3477,Dalyenong,Longerenong,-3.8,42.5,416.5,Arid
+3477,Kooreh,Longerenong,-3.8,42.5,416.5,Arid
+3477,Marnoo East,Longerenong,-3.8,42.5,416.5,Arid
+3477,Moolerr,Longerenong,-3.8,42.5,416.5,Arid
+3477,Moyreisk,Longerenong,-3.8,42.5,416.5,Arid
+3477,Tottington,Longerenong,-3.8,42.5,416.5,Arid
+3477,Traynors Lagoon,Longerenong,-3.8,42.5,416.5,Arid
+3477,Winjallok,Longerenong,-3.8,42.5,416.5,Arid
+3477,York Plains,Longerenong,-3.8,42.5,416.5,Arid
+3478,Moonambel,Maryborough,-1.6,40.2,526.7,Temperate
+3478,Warrenmang,Maryborough,-1.6,40.2,526.7,Temperate
+3478,Yawong Hills,Maryborough,-1.6,40.2,526.7,Temperate
+3480,Jeffcott,Longerenong,-3.8,42.5,416.5,Arid
+3480,Jeffcott North,Longerenong,-3.8,42.5,416.5,Arid
+3480,Laen,Longerenong,-3.8,42.5,416.5,Arid
+3480,Laen East,Longerenong,-3.8,42.5,416.5,Arid
+3480,Laen North,Longerenong,-3.8,42.5,416.5,Arid
+3482,Massey,Kellalac (Warracknabeal Airport),-3.1,43,289.6,Arid
+3482,Morton Plains,Kellalac (Warracknabeal Airport),-3.1,43,289.6,Arid
+3482,Warmur,Kellalac (Warracknabeal Airport),-3.1,43,289.6,Arid
+3482,Watchem,Kellalac (Warracknabeal Airport),-3.1,43,289.6,Arid
+3482,Watchem West,Kellalac (Warracknabeal Airport),-3.1,43,289.6,Arid
+3483,Birchip,Walpeup Research,-0.1,43.7,330.7,Arid
+3483,Birchip West,Walpeup Research,-0.1,43.7,330.7,Arid
+3483,Curyo,Walpeup Research,-0.1,43.7,330.7,Arid
+3483,Jil Jil,Walpeup Research,-0.1,43.7,330.7,Arid
+3483,Karyrie,Walpeup Research,-0.1,43.7,330.7,Arid
+3483,Kinnabulla,Walpeup Research,-0.1,43.7,330.7,Arid
+3483,Marlbed,Walpeup Research,-0.1,43.7,330.7,Arid
+3483,Whirily,Walpeup Research,-0.1,43.7,330.7,Arid
+3485,Watchupga,Walpeup Research,-0.1,43.7,330.7,Arid
+3485,Willangie,Walpeup Research,-0.1,43.7,330.7,Arid
+3485,Woomelang,Walpeup Research,-0.1,43.7,330.7,Arid
+3488,Turriff,Kellalac (Warracknabeal Airport),-3.1,43,289.6,Arid
+3488,Turriff East,Kellalac (Warracknabeal Airport),-3.1,43,289.6,Arid
+3490,Boinka,Walpeup Research,-0.1,43.7,330.7,Arid
+3490,Kulwin,Walpeup Research,-0.1,43.7,330.7,Arid
+3490,Mittyack,Walpeup Research,-0.1,43.7,330.7,Arid
+3490,Murray-Sunset,Walpeup Research,-0.1,43.7,330.7,Arid
+3490,Ouyen,Walpeup Research,-0.1,43.7,330.7,Arid
+3490,Torrita,Walpeup Research,-0.1,43.7,330.7,Arid
+3490,Tutye,Walpeup Research,-0.1,43.7,330.7,Arid
+3496,Culullueraine,Walpeup Research,-0.1,43.7,330.7,Arid
+3496,Meringur,Walpeup Research,-0.1,43.7,330.7,Arid
+3496,Merrinee,Walpeup Research,-0.1,43.7,330.7,Arid
+3496,Red Cliffs,Mildura Airport,-1.3,44.2,287.4,Arid
+3496,Werrimull,Mildura Airport,-1.3,44.2,287.4,Arid
+3500,Mildura,Mildura Airport,-1.3,44.2,287.4,Arid
+3500,Mildura West,Mildura Airport,-1.3,44.2,287.4,Arid
+3501,Mildura Centre Plaza,Mildura Airport,-1.3,44.2,287.4,Arid
+3501,Mildura South,Mildura Airport,-1.3,44.2,287.4,Arid
+3502,Mildura,Mildura Airport,-1.3,44.2,287.4,Arid
+3505,Birdwoodton,Mildura Airport,-1.3,44.2,287.4,Arid
+3505,Merbein,Mildura Airport,-1.3,44.2,287.4,Arid
+3505,Merbein South,Mildura Airport,-1.3,44.2,287.4,Arid
+3505,Merbein West,Mildura Airport,-1.3,44.2,287.4,Arid
+3505,Wargan,Mildura Airport,-1.3,44.2,287.4,Arid
+3505,Yelta,Mildura Airport,-1.3,44.2,287.4,Arid
+3506,Cowangie,Walpeup Research,-0.1,43.7,330.7,Arid
+3507,Walpeup,Walpeup Research,-0.1,43.7,330.7,Arid
+3509,Underbool,Walpeup Research,-0.1,43.7,330.7,Arid
+3512,Carina,Walpeup Research,-0.1,43.7,330.7,Arid
+3512,Murrayville,Walpeup Research,-0.1,43.7,330.7,Arid
+3515,Marong,Bendigo Airport,-2.4,40.9,510.7,Cool
+3516,Bridgewater,Bendigo Airport,-2.4,40.9,510.7,Cool
+3516,Bridgewater North,Bendigo Airport,-2.4,40.9,510.7,Cool
+3516,Bridgewater on Loddon,Bendigo Airport,-2.4,40.9,510.7,Cool
+3516,Yarrabberb,Bendigo Airport,-2.4,40.9,510.7,Cool
+3517,Brenanah,Bendigo Airport,-2.4,40.9,510.7,Cool
+3517,Jarklin,Bendigo Airport,-2.4,40.9,510.7,Cool
+3517,Kingower,Bendigo Airport,-2.4,40.9,510.7,Cool
+3517,Kurting,Bendigo Airport,-2.4,40.9,510.7,Cool
+3517,Powlett Plains,Bendigo Airport,-2.4,40.9,510.7,Cool
+3518,Borung,Charlton,-3.1,42.7,375,Arid
+3518,Kurraca,Charlton,-3.1,42.7,375,Arid
+3518,Kurraca West,Charlton,-3.1,42.7,375,Arid
+3518,Wedderburn,Charlton,-3.1,42.7,375,Arid
+3518,Wedderburn Junction,Charlton,-3.1,42.7,375,Arid
+3518,Wehla,Charlton,-3.1,42.7,375,Arid
+3518,Woolshed Flat,Charlton,-3.1,42.7,375,Arid
+3518,Woosang,Charlton,-3.1,42.7,375,Arid
+3520,Kynypanial,Charlton,-3.1,42.7,375,Arid
+3520,Korong Vale,Charlton,-3.1,42.7,375,Arid
+3521,Pyalong,Mangalore Airport,-3.3,41.1,568.6,Cool
+3522,Tooborac,Mangalore Airport,-3.3,41.1,568.6,Cool
+3523,Costerfield,Mangalore Airport,-3.3,41.1,568.6,Cool
+3523,Knowsley,Mangalore Airport,-3.3,41.1,568.6,Cool
+3523,Moormbool West,Mangalore Airport,-3.3,41.1,568.6,Cool
+3523,Mount Camel,Mangalore Airport,-3.3,41.1,568.6,Cool
+3523,Ladys Pass,Mangalore Airport,-3.3,41.1,568.6,Cool
+3525,Lake Marmal,Kerang,-2.7,41.5,373.5,Arid
+3525,Wychitella,Kerang,-2.7,41.5,373.5,Arid
+3525,Wychitella North,Kerang,-2.7,41.5,373.5,Arid
+3527,Jeruk,Kerang,-2.7,41.5,373.5,Arid
+3527,Thalia,Kerang,-2.7,41.5,373.5,Arid
+3527,Towaninny,Kerang,-2.7,41.5,373.5,Arid
+3527,Towaninny South,Kerang,-2.7,41.5,373.5,Arid
+3527,Wycheproof,Kerang,-2.7,41.5,373.5,Arid
+3527,Wycheproof South,Kerang,-2.7,41.5,373.5,Arid
+3529,Kalpienung,Kerang,-2.7,41.5,373.5,Arid
+3529,Nullawil,Kerang,-2.7,41.5,373.5,Arid
+3530,Culgoa,Walpeup Research,-0.1,43.7,330.7,Arid
+3530,Wangie,Walpeup Research,-0.1,43.7,330.7,Arid
+3530,Warne,Walpeup Research,-0.1,43.7,330.7,Arid
+3531,Boigbeat,Kerang,-2.7,41.5,373.5,Arid
+3533,Bimbourie,Kerang,-2.7,41.5,373.5,Arid
+3533,Lake Tyrrell,Kerang,-2.7,41.5,373.5,Arid
+3533,Nyarrin,Kerang,-2.7,41.5,373.5,Arid
+3533,Tyenna,Kerang,-2.7,41.5,373.5,Arid
+3533,Tyrrell,Kerang,-2.7,41.5,373.5,Arid
+3533,Tyrrell Downs,Kerang,-2.7,41.5,373.5,Arid
+3537,Boort,Kerang,-2.7,41.5,373.5,Arid
+3537,Lethbridge,Kerang,-2.7,41.5,373.5,Arid
+3537,Minmindie,Kerang,-2.7,41.5,373.5,Arid
+3537,Yando,Kerang,-2.7,41.5,373.5,Arid
+3540,Quambatook,Kerang,-2.7,41.5,373.5,Arid
+3540,Oakvale,Kerang,-2.7,41.5,373.5,Arid
+3542,Lalbert,Kerang,-2.7,41.5,373.5,Arid
+3542,Tittybong,Kerang,-2.7,41.5,373.5,Arid
+3544,Murmungin,Kerang,-2.7,41.5,373.5,Arid
+3544,Ultima,Kerang,-2.7,41.5,373.5,Arid
+3544,Ultima East,Kerang,-2.7,41.5,373.5,Arid
+3544,Waitchie,Kerang,-2.7,41.5,373.5,Arid
+3546,Bolton,Kerang,-2.7,41.5,373.5,Arid
+3546,Manangatang,Kerang,-2.7,41.5,373.5,Arid
+3546,Turoar,Kerang,-2.7,41.5,373.5,Arid
+3546,Winnambool,Kerang,-2.7,41.5,373.5,Arid
+3549,Annuello,Kerang,-2.7,41.5,373.5,Arid
+3549,Tol Tol,Kerang,-2.7,41.5,373.5,Arid
+3549,Wandown,Kerang,-2.7,41.5,373.5,Arid
+3549,Wemen,Kerang,-2.7,41.5,373.5,Arid
+3550,Bendigo,Bendigo Airport,-2.4,40.9,510.7,Cool
+3550,Kennington,Bendigo Airport,-2.4,40.9,510.7,Cool
+3550,North Bendigo,Bendigo Airport,-2.4,40.9,510.7,Cool
+3550,Quarry Hill,Bendigo Airport,-2.4,40.9,510.7,Cool
+3550,West Bendigo,Bendigo Airport,-2.4,40.9,510.7,Cool
+3550,White Hills,Bendigo Airport,-2.4,40.9,510.7,Cool
+3551,Junortoun,Bendigo Airport,-2.4,40.9,510.7,Cool
+3551,Kimbolton,Bendigo Airport,-2.4,40.9,510.7,Cool
+3551,Lake Eppalock,Bendigo Airport,-2.4,40.9,510.7,Cool
+3551,Maiden Gully,Bendigo Airport,-2.4,40.9,510.7,Cool
+3551,Mandurang,Bendigo Airport,-2.4,40.9,510.7,Cool
+3551,Mandurang South,Bendigo Airport,-2.4,40.9,510.7,Cool
+3551,Murphys Creek,Bendigo Airport,-2.4,40.9,510.7,Cool
+3551,Toolleen,Bendigo Airport,-2.4,40.9,510.7,Cool
+3551,Waanyarra,Bendigo Airport,-2.4,40.9,510.7,Cool
+3551,Wellsford,Bendigo Airport,-2.4,40.9,510.7,Cool
+3551,Woodstock on Loddon,Bendigo Airport,-2.4,40.9,510.7,Cool
+3555,Kangaroo Flat,Bendigo Airport,-2.4,40.9,510.7,Cool
+3555,Lanesell Plaza,Bendigo Airport,-2.4,40.9,510.7,Cool
+3556,Whipstick,Bendigo Airport,-2.4,40.9,510.7,Cool
+3556,Woodvale,Bendigo Airport,-2.4,40.9,510.7,Cool
+3556,Yarraberb,Bendigo Airport,-2.4,40.9,510.7,Cool
+3561,Bonn,Kyabram,-2.8,42.3,451.2,Cool
+3561,Timmering,Kyabram,-2.8,42.3,451.2,Cool
+3562,Torrumbarry,Kyabram,-2.8,42.3,451.2,Cool
+3564,Kanyapella,Kyabram,-2.8,42.3,451.2,Cool
+3564,Wharparilla,Kyabram,-2.8,42.3,451.2,Cool
+3565,Kotta,Kyabram,-2.8,42.3,451.2,Cool
+3568,Cullen,Kyabram,-2.8,42.3,451.2,Cool
+3568,Daltons Bridge,Kyabram,-2.8,42.3,451.2,Cool
+3568,Keely,Kyabram,-2.8,42.3,451.2,Cool
+3568,McMillans,Kyabram,-2.8,42.3,451.2,Cool
+3568,Mead,Kyabram,-2.8,42.3,451.2,Cool
+3568,Mincha West,Kyabram,-2.8,42.3,451.2,Cool
+3568,Wee Wee Rup,Kyabram,-2.8,42.3,451.2,Cool
+3570,Kamarooka,Bendigo Airport,-2.4,40.9,510.7,Cool
+3570,Raywood,Bendigo Airport,-2.4,40.9,510.7,Cool
+3571,Kamarooka North,Bendigo Airport,-2.4,40.9,510.7,Cool
+3571,Pompapiel,Bendigo Airport,-2.4,40.9,510.7,Cool
+3572,Milloo,Kyabram,-2.8,42.3,451.2,Cool
+3572,Prairie,Kyabram,-2.8,42.3,451.2,Cool
+3573,Mitiamo,Bendigo Airport,-2.4,40.9,510.7,Cool
+3575,Jungaburra,Kyabram,-2.8,42.3,451.2,Cool
+3575,Mincha,Kyabram,-2.8,42.3,451.2,Cool
+3575,Mologa,Kyabram,-2.8,42.3,451.2,Cool
+3575,Pyramid Hill,Kyabram,-2.8,42.3,451.2,Cool
+3575,Yarrawalla,Kyabram,-2.8,42.3,451.2,Cool
+3579,Appin,Kyabram,-2.8,42.3,451.2,Cool
+3579,Appin South,Kyabram,-2.8,42.3,451.2,Cool
+3579,Kerang,Kerang,-2.7,41.5,373.5,Arid
+3579,Kerang East,Kerang,-2.7,41.5,373.5,Arid
+3579,Koroop,Kerang,-2.7,41.5,373.5,Arid
+3579,Lake Meran,Kerang,-2.7,41.5,373.5,Arid
+3579,Macorna,Kerang,-2.7,41.5,373.5,Arid
+3579,Meering West,Kerang,-2.7,41.5,373.5,Arid
+3579,Milnes Bridge,Kerang,-2.7,41.5,373.5,Arid
+3579,Murrabit,Kerang,-2.7,41.5,373.5,Arid
+3579,Murrabit West,Kerang,-2.7,41.5,373.5,Arid
+3579,Tragowel,Kerang,-2.7,41.5,373.5,Arid
+3579,Wandella,Kerang,-2.7,41.5,373.5,Arid
+3579,Westby,Kerang,-2.7,41.5,373.5,Arid
+3580,Koondrook,Kerang,-2.7,41.5,373.5,Arid
+3581,Lake Charm,Kerang,-2.7,41.5,373.5,Arid
+3583,Tresco,Kerang,-2.7,41.5,373.5,Arid
+3584,Lake Boga,Kerang,-2.7,41.5,373.5,Arid
+3584,Tresco West,Kerang,-2.7,41.5,373.5,Arid
+3585,Kunat,Kyabram,-2.8,42.3,451.2,Cool
+3585,Meatian,Kyabram,-2.8,42.3,451.2,Cool
+3585,Nyrraby,Kyabram,-2.8,42.3,451.2,Cool
+3585,Pira,Kyabram,-2.8,42.3,451.2,Cool
+3585,Polisbet,Kyabram,-2.8,42.3,451.2,Cool
+3585,Winlaton,Kyabram,-2.8,42.3,451.2,Cool
+3586,Murrawee,Kyabram,-2.8,42.3,451.2,Cool
+3586,Murraydale,Kyabram,-2.8,42.3,451.2,Cool
+3586,Tyntynder,Kyabram,-2.8,42.3,451.2,Cool
+3586,Tyntynder South,Kyabram,-2.8,42.3,451.2,Cool
+3588,Woorinen South,Kerang,-2.7,41.5,373.5,Arid
+3589,Woorinen,Kerang,-2.7,41.5,373.5,Arid
+3589,Woorinen North,Kerang,-2.7,41.5,373.5,Arid
+3591,Vinifera,Kerang,-2.7,41.5,373.5,Arid
+3594,Nyah,Kerang,-2.7,41.5,373.5,Arid
+3595,Nyah West,Kerang,-2.7,41.5,373.5,Arid
+3596,Miralie,Kerang,-2.7,41.5,373.5,Arid
+3596,Towan,Kerang,-2.7,41.5,373.5,Arid
+3596,Wood Wood,Kerang,-2.7,41.5,373.5,Arid
+3597,Kenley,Kerang,-2.7,41.5,373.5,Arid
+3597,Kooloonong,Kerang,-2.7,41.5,373.5,Arid
+3597,Lake Powell,Kerang,-2.7,41.5,373.5,Arid
+3599,Boundary Bend,Kerang,-2.7,41.5,373.5,Arid
+3608,Kirwans Bridge,Mangalore Airport,-3.3,41.1,568.6,Cool
+3608,Mitchellstown,Mangalore Airport,-3.3,41.1,568.6,Cool
+3608,Wahring,Shepparton Airport,-2.3,41.8,451.7,Cool
+3608,Wirrate,Shepparton Airport,-2.3,41.8,451.7,Cool
+3610,Moorilim,Shepparton Airport,-2.3,41.8,451.7,Cool
+3610,Murchison,Shepparton Airport,-2.3,41.8,451.7,Cool
+3610,Murchison East,Shepparton Airport,-2.3,41.8,451.7,Cool
+3610,Murchison North,Shepparton Airport,-2.3,41.8,451.7,Cool
+3612,Moora,Shepparton Airport,-2.3,41.8,451.7,Cool
+3612,Wanalta,Shepparton Airport,-2.3,41.8,451.7,Cool
+3612,Waranga Shores,Shepparton Airport,-2.3,41.8,451.7,Cool
+3612,Whroo,Shepparton Airport,-2.3,41.8,451.7,Cool
+3614,Toolamba,Shepparton Airport,-2.3,41.8,451.7,Cool
+3614,Toolamba West,Shepparton Airport,-2.3,41.8,451.7,Cool
+3616,Mooroopna North West,Shepparton Airport,-2.3,41.8,451.7,Cool
+3618,Merrigum,Shepparton Airport,-2.3,41.8,451.7,Cool
+3619,Kyabram,Kyabram,-2.8,42.3,451.2,Cool
+3620,Kyabram,Kyabram,-2.8,42.3,451.2,Cool
+3620,Kyabram South,Kyabram,-2.8,42.3,451.2,Cool
+3620,Wyuna,Kyabram,-2.8,42.3,451.2,Cool
+3620,Wyuna East,Kyabram,-2.8,42.3,451.2,Cool
+3621,Kyvalley,Shepparton Airport,-2.3,41.8,451.7,Cool
+3621,Tongala,Shepparton Airport,-2.3,41.8,451.7,Cool
+3621,Yambuna,Shepparton Airport,-2.3,41.8,451.7,Cool
+3622,Koyuga,Shepparton Airport,-2.3,41.8,451.7,Cool
+3629,Mooroopna,Shepparton Airport,-2.3,41.8,451.7,Cool
+3629,Mooroopna North,Shepparton Airport,-2.3,41.8,451.7,Cool
+3629,Undera,Shepparton Airport,-2.3,41.8,451.7,Cool
+3630,Shepparton,Shepparton Airport,-2.3,41.8,451.7,Cool
+3631,Brandit,Shepparton Airport,-2.3,41.8,451.7,Cool
+3631,Karramomus,Shepparton Airport,-2.3,41.8,451.7,Cool
+3631,Katandra,Shepparton Airport,-2.3,41.8,451.7,Cool
+3631,Katandra West,Shepparton Airport,-2.3,41.8,451.7,Cool
+3631,Kialla,Shepparton Airport,-2.3,41.8,451.7,Cool
+3631,Kialla East,Shepparton Airport,-2.3,41.8,451.7,Cool
+3631,Kialla West,Shepparton Airport,-2.3,41.8,451.7,Cool
+3631,Lemons,Shepparton Airport,-2.3,41.8,451.7,Cool
+3631,Orrvale,Shepparton Airport,-2.3,41.8,451.7,Cool
+3634,Katunga,Shepparton Airport,-2.3,41.8,451.7,Cool
+3634,Marionvale,Shepparton Airport,-2.3,41.8,451.7,Cool
+3634,Marungi,Shepparton Airport,-2.3,41.8,451.7,Cool
+3634,Zeerust,Shepparton Airport,-2.3,41.8,451.7,Cool
+3635,Kaarimba,Shepparton Airport,-2.3,41.8,451.7,Cool
+3635,Mundoona,Shepparton Airport,-2.3,41.8,451.7,Cool
+3635,Wunghnu,Shepparton Airport,-2.3,41.8,451.7,Cool
+3636,Numurkah,Shepparton Airport,-2.3,41.8,451.7,Cool
+3637,Waai,Shepparton Airport,-2.3,41.8,451.7,Cool
+3637,Yalca,Shepparton Airport,-2.3,41.8,451.7,Cool
+3638,Kotupna,Shepparton Airport,-2.3,41.8,451.7,Cool
+3639,Lower Moira,Shepparton Airport,-2.3,41.8,451.7,Cool
+3640,Katunga,Shepparton Airport,-2.3,41.8,451.7,Cool
+3641,Ulupna,Shepparton Airport,-2.3,41.8,451.7,Cool
+3644,Koondrook,Kerang,-2.7,41.5,373.5,Arid
+3644,Koonoomoo,Shepparton Airport,-2.3,41.8,451.7,Cool
+3644,Muckatah,Shepparton Airport,-2.3,41.8,451.7,Cool
+3644,Yarrawonga,Yarrawonga,-1.9,41.5,477,Temperate
+3644,Yarroweyah,Shepparton Airport,-2.3,41.8,451.7,Cool
+3646,Major Plains,Benalla Airport,-3.5,40.7,615.3,Cool
+3646,Mount Major,Benalla Airport,-3.5,40.7,615.3,Cool
+3646,Youanmite,Benalla Airport,-3.5,40.7,615.3,Cool
+3646,Yabba North,Benalla Airport,-3.5,40.7,615.3,Cool
+3646,Yabba South,Benalla Airport,-3.5,40.7,615.3,Cool
+3649,Katamatite,Yarrawonga,-1.9,41.5,477,Temperate
+3649,Katamatite East,Yarrawonga,-1.9,41.5,477,Temperate
+3658,Tyaak,Mangalore Airport,-3.3,41.1,568.6,Cool
+3658,Waterford Park,Mangalore Airport,-3.3,41.1,568.6,Cool
+3660,Northwood,Tallarook, ,,,Temperate
+3660,Trawool,Tallarook, ,,,Temperate
+3660,Whiteheads Creek,Tallarook, ,,,Temperate
+3662,Puckapunyal,Puckapunyal Lyon Hill (Defence),-0.5,40.4,400.6,Arid
+3663,Mangalore,Mangalore Airport,-3.3,41.1,568.6,Cool
+3664,Upton Hill,Mangalore Airport,-3.3,41.1,568.6,Cool
+3665,Longwood,Benalla Airport,-3.5,40.7,615.3,Cool
+3666,Creightons Creek,Benalla Airport,-3.5,40.7,615.3,Cool
+3666,Kelvin View,Benalla Airport,-3.5,40.7,615.3,Cool
+3666,Kithbrook,Benalla Airport,-3.5,40.7,615.3,Cool
+3666,Longwood East,Benalla Airport,-3.5,40.7,615.3,Cool
+3666,Moglonemby,Benalla Airport,-3.5,40.7,615.3,Cool
+3666,Molka,Benalla Airport,-3.5,40.7,615.3,Cool
+3666,Pranjip,Benalla Airport,-3.5,40.7,615.3,Cool
+3669,Boho,Benalla Airport,-3.5,40.7,615.3,Cool
+3669,Boho South,Benalla Airport,-3.5,40.7,615.3,Cool
+3669,Creek Junction,Benalla Airport,-3.5,40.7,615.3,Cool
+3669,Koonda,Benalla Airport,-3.5,40.7,615.3,Cool
+3669,Marraweeney,Benalla Airport,-3.5,40.7,615.3,Cool
+3669,Upotipotpon,Benalla Airport,-3.5,40.7,615.3,Cool
+3669,Violet Town,Benalla Airport,-3.5,40.7,615.3,Cool
+3670,Warrenbayne,Benalla Airport,-3.5,40.7,615.3,Cool
+3672,Glenrowan,Wangaratta Aero,-4.7,41,615.1,Cool
+3673,Bricker Creek,Wangaratta Aero,-4.7,41,615.1,Cool
+3673,Lurg,Wangaratta Aero,-4.7,41,615.1,Cool
+3673,Molyullah,Wangaratta Aero,-4.7,41,615.1,Cool
+3673,Moorngag,Wangaratta Aero,-4.7,41,615.1,Cool
+3673,Upper Ryans Creek,Wangaratta Aero,-4.7,41,615.1,Cool
+3673,Winton,Wangaratta Aero,-4.7,41,615.1,Cool
+3673,Winton North,Wangaratta Aero,-4.7,41,615.1,Cool
+3675,Boweya,Wangaratta Aero,-4.7,41,615.1,Cool
+3675,Boweya North,Wangaratta Aero,-4.7,41,615.1,Cool
+3675,Mount Bruno,Wangaratta Aero,-4.7,41,615.1,Cool
+3676,Wangaratta,Wangaratta Aero,-4.7,41,615.1,Cool
+3677,Wangaratta,Wangaratta Aero,-4.7,41,615.1,Cool
+3677,Yarunga,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,Bobinawarrah,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,Boorhaman,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,Boorhaman East,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,Bows,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,Greta,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,Greta South,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,Killawarra,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,King Valley,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,Laceby,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,Markwood,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,Milawa,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,North Wangaratta,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,Oxley,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,Oxley Flats,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,Wabonga,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,Waldara,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,Wandiligong,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,Wangandary,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,Wangaratta South,Wangaratta Aero,-4.7,41,615.1,Cool
+3678,Whitlands,Wangaratta Aero,-4.7,41,615.1,Cool
+3682,Boralma,Wangaratta Aero,-4.7,41,615.1,Cool
+3685,Boorhaman North,Wangaratta Aero,-4.7,41,615.1,Cool
+3685,Carlisle,Wangaratta Aero,-4.7,41,615.1,Cool
+3687,Wahgunyah,Rutherglen Research,-5.4,41,588.4,Cool
+3688,Gooramadda,Rutherglen Research,-5.4,41,588.4,Cool
+3689,Wodonga,Rutherglen Research,-5.4,41,588.4,Cool
+3690,West Wodonga,Rutherglen Research,-5.4,41,588.4,Cool
+3690,Wodonga,Rutherglen Research,-5.4,41,588.4,Cool
+3690,Wodonga Plaza,Rutherglen Research,-5.4,41,588.4,Cool
+3691,Allans Flat,Rutherglen Research,-5.4,41,588.4,Cool
+3691,Barnawartha,Rutherglen Research,-5.4,41,588.4,Cool
+3691,Barnawartha North,Rutherglen Research,-5.4,41,588.4,Cool
+3691,Bonegilla,Rutherglen Research,-5.4,41,588.4,Cool
+3691,Dederang,Rutherglen Research,-5.4,41,588.4,Cool
+3691,Gundowring,Rutherglen Research,-5.4,41,588.4,Cool
+3691,Kancoona,Rutherglen Research,-5.4,41,588.4,Cool
+3691,Kergunyah,Rutherglen Research,-5.4,41,588.4,Cool
+3691,Kergunyah South,Rutherglen Research,-5.4,41,588.4,Cool
+3691,Kiewa,Rutherglen Research,-5.4,41,588.4,Cool
+3691,Killara,Rutherglen Research,-5.4,41,588.4,Cool
+3691,Leneva,Rutherglen Research,-5.4,41,588.4,Cool
+3691,Lucyvale,Rutherglen Research,-5.4,41,588.4,Cool
+3691,Mongans Bridge,Rutherglen Research,-5.4,41,588.4,Cool
+3691,Osbornes Flat,Rutherglen Research,-5.4,41,588.4,Cool
+3691,Thologolong,Rutherglen Research,-5.4,41,588.4,Cool
+3691,Upper Gundowring,Rutherglen Research,-5.4,41,588.4,Cool
+3699,Bogong,Falls Creek,-7.6,25,1393.3,Cool
+3699,Mount Beauty,Falls Creek,-7.6,25,1393.3,Cool
+3701,Dartmouth,Dartmouth Reservoir,-5.1,38.5,999.6,Cool
+3701,Mitta Mitta,Dartmouth Reservoir,-5.1,38.5,999.6,Cool
+3701,Old Tallangatta,Dartmouth Reservoir,-5.1,38.5,999.6,Cool
+3704,Koetong,Corryong Airport,-5.5,39.2,815.5,Cool
+3705,Cudgewa,Corryong Airport,-5.5,39.2,815.5,Cool
+3707,Corryong,Corryong Airport,-5.5,39.2,815.5,Cool
+3707,Thowgla Valley,Corryong Airport,-5.5,39.2,815.5,Cool
+3707,Tom Groggin,Corryong Airport,-5.5,39.2,815.5,Cool
+3707,Towong,Corryong Airport,-5.5,39.2,815.5,Cool
+3707,Towong Upper,Corryong Airport,-5.5,39.2,815.5,Cool
+3708,Tintaldra,Corryong Airport,-5.5,39.2,815.5,Cool
+3709,Mount Alfred,Corryong Airport,-5.5,39.2,815.5,Cool
+3709,Walwa,Corryong Airport,-5.5,39.2,815.5,Cool
+3712,Thornton,Edi Upper,-1.4,39,1033.2,Temperate
+3713,Lake Eildon,Lake Eildon,-1.4,38.8,851.3,Temperate
+3714,Acheron,Lake Eildon,-1.4,38.8,851.3,Temperate
+3714,Alexandra,Lake Eildon,-1.4,38.8,851.3,Temperate
+3714,Korrella,Lake Eildon,-1.4,38.8,851.3,Temperate
+3714,Maintongoon,Lake Eildon,-1.4,38.8,851.3,Temperate
+3714,Whanregarwen,Lake Eildon,-1.4,38.8,851.3,Temperate
+3715,Ancona,Lake Eildon,-1.4,38.8,851.3,Temperate
+3715,Merton,Lake Eildon,-1.4,38.8,851.3,Temperate
+3715,Woodfield,Lake Eildon,-1.4,38.8,851.3,Temperate
+3717,Killingworth,Edi Upper,-1.4,39,1033.2,Temperate
+3717,Murrindindi,Lake Eildon,-1.4,38.8,851.3,Temperate
+3717,Yea,Edi Upper,-1.4,39,1033.2,Temperate
+3718,Molesworth,Lake Eildon,-1.4,38.8,851.3,Temperate
+3719,Kanumbra,Lake Eildon,-1.4,38.8,851.3,Temperate
+3719,Yarck,Lake Eildon,-1.4,38.8,851.3,Temperate
+3720,Bonnie Doon,Lake Eildon,-1.4,38.8,851.3,Temperate
+3722,Mansfield,Edi Upper,-1.4,39,1033.2,Temperate
+3722,Mirimbah,Edi Upper,-1.4,39,1033.2,Temperate
+3723,Boorolite,Mount Buller,-6.6,25.3,1574.5,Cool
+3723,Bridge Creek,Mount Buller,-6.6,25.3,1574.5,Cool
+3723,Jamieson,Mount Buller,-6.6,25.3,1574.5,Cool
+3723,Knockwood,Mount Buller,-6.6,25.3,1574.5,Cool
+3723,Macs Cove,Mount Buller,-6.6,25.3,1574.5,Cool
+3723,Maindample,Mount Buller,-6.6,25.3,1574.5,Cool
+3723,Matlock,Mount Buller,-6.6,25.3,1574.5,Cool
+3723,Merrijig,Mount Buller,-6.6,25.3,1574.5,Cool
+3723,Mountain Bay,Mount Buller,-6.6,25.3,1574.5,Cool
+3723,Mount Buller,Mount Buller,-6.6,25.3,1574.5,Cool
+3723,Piries,Mount Buller,-6.6,25.3,1574.5,Cool
+3723,Tolmie,Mount Buller,-6.6,25.3,1574.5,Cool
+3723,Woods Point,Mount Buller,-6.6,25.3,1574.5,Cool
+3724,Mansfield,Edi Upper,-1.4,39,1033.2,Temperate
+3725,Boxwood,Edi Upper,-1.4,39,1033.2,Temperate
+3725,Major Plains,Edi Upper,-1.4,39,1033.2,Temperate
+3725,Woodfield,Edi Upper,-1.4,39,1033.2,Temperate
+3726,Thoona,Edi Upper,-1.4,39,1033.2,Temperate
+3727,Almonds,Edi Upper,-1.4,39,1033.2,Temperate
+3727,Lake Rowan,Edi Upper,-1.4,39,1033.2,Temperate
+3727,Yundool,Edi Upper,-1.4,39,1033.2,Temperate
+3728,Boomahnoomoonah,Edi Upper,-1.4,39,1033.2,Temperate
+3728,Tungamah,Edi Upper,-1.4,39,1033.2,Temperate
+3728,Youarang,Edi Upper,-1.4,39,1033.2,Temperate
+3730,Boosey,Edi Upper,-1.4,39,1033.2,Temperate
+3730,Yarrawonga,Yarrawonga,-1.9,41.5,477,Temperate
+3730,Yarrawonga South,Yarrawonga,-1.9,41.5,477,Temperate
+3732,Moyhu,Edi Upper,-1.4,39,1033.2,Temperate
+3733,Whitfield,Edi Upper,-1.4,39,1033.2,Temperate
+3735,Bowmans Forest,Edi Upper,-1.4,39,1033.2,Temperate
+3735,Whorouly,Edi Upper,-1.4,39,1033.2,Temperate
+3735,Whorouly East,Edi Upper,-1.4,39,1033.2,Temperate
+3735,Whorouly South,Edi Upper,-1.4,39,1033.2,Temperate
+3737,Abbeyard,Edi Upper,-1.4,39,1033.2,Temperate
+3737,Dandongadale,Edi Upper,-1.4,39,1033.2,Temperate
+3737,Merriang,Edi Upper,-1.4,39,1033.2,Temperate
+3737,Merriang South,Edi Upper,-1.4,39,1033.2,Temperate
+3737,Mudgegonga,Edi Upper,-1.4,39,1033.2,Temperate
+3737,Nug Nug,Edi Upper,-1.4,39,1033.2,Temperate
+3737,Wonnangatta,Edi Upper,-1.4,39,1033.2,Temperate
+3738,Ovens,Edi Upper,-1.4,39,1033.2,Temperate
+3740,Mount Buffalo,Edi Upper,-1.4,39,1033.2,Temperate
+3740,Porepunkah,Edi Upper,-1.4,39,1033.2,Temperate
+3741,Bright,Edi Upper,-1.4,39,1033.2,Temperate
+3741,Mount Hotham,Mount Hotham,-7.6,24.3,1496.3,Cool
+3744,Wandiligong,Edi Upper,-1.4,39,1033.2,Temperate
+3747,Murmungee,Edi Upper,-1.4,39,1033.2,Temperate
+3747,Wooragee,Edi Upper,-1.4,39,1033.2,Temperate
+3749,Yackandandah,Edi Upper,-1.4,39,1033.2,Temperate
+3750,Wollert,Melbourne Airport,0,41.5,537.3,Temperate
+3751,Woodstock,Melbourne Airport,0,41.5,537.3,Temperate
+3754,Mernda,Melbourne Airport,0,41.5,537.3,Temperate
+3755,Yan Yean,Melbourne Airport,0,41.5,537.3,Temperate
+3756,Darraweit Guim,Melbourne Airport,0,41.5,537.3,Temperate
+3756,Upper Plenty,Melbourne Airport,0,41.5,537.3,Temperate
+3756,Wallan,Melbourne Airport,0,41.5,537.3,Temperate
+3757,Kinglake Central,Melbourne Airport,0,41.5,537.3,Temperate
+3757,Kinglake West,Melbourne Airport,0,41.5,537.3,Temperate
+3757,Whittlesea,Melbourne Airport,0,41.5,537.3,Temperate
+3758,Wandong,Melbourne Airport,0,41.5,537.3,Temperate
+3760,Smiths Gully,Melbourne Airport,0,41.5,537.3,Temperate
+3763,Kinglake,Melbourne Airport,0,41.5,537.3,Temperate
+3764,Kilmore,Melbourne Airport,0,41.5,537.3,Temperate
+3764,Kilmore East,Melbourne Airport,0,41.5,537.3,Temperate
+3764,Moranding,Melbourne Airport,0,41.5,537.3,Temperate
+3764,Willowmavin,Melbourne Airport,0,41.5,537.3,Temperate
+3765,Montrose,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3766,Kalorama,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3767,Mount Dandenong,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3770,Yering,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3775,Yarra Glen,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3777,Steels Creek,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3777,Toolangi,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3777,Mount Toolebewong,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3779,Marysville,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3781,Mount Burnett,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3782,Macclesfield,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3785,Tremont,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3788,Olinda,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3791,Kallista,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3792,The Patch,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3793,Monbulk,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3796,Mount Evelyn,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3797,Powellstown,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3797,Three Bridges,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3797,Yarra Junction,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3799,McMahons Creek,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3799,Millgrove,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3799,Warburton,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3799,Wesburn,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3800,Monash University,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3802,Endeavour Hills,Moorabbin Airport,-0.7,41,704.5,Temperate
+3803,Hallam,Moorabbin Airport,-0.7,41,704.5,Temperate
+3804,Narre Warren North,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3805,Narre Warren,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3806,Berwick,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3807,Beaconsfield,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3808,Beaconsfield Upper,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3809,Officer,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3809,Officer South,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3810,Pakenham,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3810,Pakenham South,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3810,Pakenham Upper,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3812,Maryknoll,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3813,Tynong,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3813,Tynong North,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3814,Vervale,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3815,Tonimbuk,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3816,Labertouche,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3816,Longwarry,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3816,Longwarry North,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3816,Modella,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3818,Jindivick,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3820,Drouin,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3820,Drouin East,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3820,Drouin South,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3820,Warragul,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3821,Brandy Creek,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3821,Bravington,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3821,Crossover,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3821,Drouin West,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3821,Warragul South,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3821,Warragul West,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3822,Darnum,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3823,Darnum,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3823,Nilma,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3823,Nilma North,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3823,Yarragon,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3823,Yarragon South,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+3824,Allambee,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3824,Thorpedale South,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3824,Trafalgar,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3824,Trafalgar East,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3824,Trafalgar South,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3825,Aberfeldy,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3825,Amor,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3825,Boola,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3825,Caringal,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3825,Jacob Creek,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3825,Jericho,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3825,Moe,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3825,Moe South,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3825,Moondarra,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3825,Rawson,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3825,Toombon,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3825,Walhalla,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3825,Walhalla East,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3825,Yallourn,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3825,Yallourn North,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3831,Shady Creek,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3832,Bloomfield,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3833,Ada,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3833,Toorongo,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3833,Vesper,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3835,Thorpdale,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3840,Jeeralang,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3840,Jeeralang Junction,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3840,Maryvale,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3840,Morwell,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3844,Blackwarry,East Sale,-3.2,39.4,593.1,Cool
+3844,Koornalta,East Sale,-3.2,39.4,593.1,Cool
+3844,Loy Yang,East Sale,-3.2,39.4,593.1,Cool
+3844,Mount Tassie,East Sale,-3.2,39.4,593.1,Cool
+3844,Tyers,East Sale,-3.2,39.4,593.1,Cool
+3844,Traralgon,East Sale,-3.2,39.4,593.1,Cool
+3844,Traralgon East,East Sale,-3.2,39.4,593.1,Cool
+3844,Traralgon South,East Sale,-3.2,39.4,593.1,Cool
+3847,Willung,East Sale,-3.2,39.4,593.1,Cool
+3847,Willung South,East Sale,-3.2,39.4,593.1,Cool
+3850,Wurruk,East Sale,-3.2,39.4,593.1,Cool
+3851,Airly,East Sale,-3.2,39.4,593.1,Cool
+3851,Darriman,East Sale,-3.2,39.4,593.1,Cool
+3851,Kilmany,East Sale,-3.2,39.4,593.1,Cool
+3851,Lake Wellington3851, Montgomery, ,0.5,,Temperate
+3851,The Heart,East Sale,-3.2,39.4,593.1,Cool
+3851,The Honeysuckles,East Sale,-3.2,39.4,593.1,Cool
+3854,Glengarry,East Sale,-3.2,39.4,593.1,Cool
+3856,Toongabbie,East Sale,-3.2,39.4,593.1,Cool
+3857,Cowwarr,East Sale,-3.2,39.4,593.1,Cool
+3858,Crookayan,East Sale,-3.2,39.4,593.1,Cool
+3858,Dawson,East Sale,-3.2,39.4,593.1,Cool
+3858,Licola,East Sale,-3.2,39.4,593.1,Cool
+3858,Licola North,East Sale,-3.2,39.4,593.1,Cool
+3858,Winnindoo,East Sale,-3.2,39.4,593.1,Cool
+3858,Worrowing,East Sale,-3.2,39.4,593.1,Cool
+3858,Yangoura,East Sale,-3.2,39.4,593.1,Cool
+3859,Tinamba,East Sale,-3.2,39.4,593.1,Cool
+3859,Tinamba West,East Sale,-3.2,39.4,593.1,Cool
+3860,Boisdale,East Sale,-3.2,39.4,593.1,Cool
+3860,Briagolong,East Sale,-3.2,39.4,593.1,Cool
+3860,Fernbank,East Sale,-3.2,39.4,593.1,Cool
+3860,Koorool,East Sale,-3.2,39.4,593.1,Cool
+3860,Maffra,East Sale,-3.2,39.4,593.1,Cool
+3860,Maffra West Upper,East Sale,-3.2,39.4,593.1,Cool
+3860,Monomak,East Sale,-3.2,39.4,593.1,Cool
+3860,Moroka,East Sale,-3.2,39.4,593.1,Cool
+3860,Newry,East Sale,-3.2,39.4,593.1,Cool
+3860,Riverslea,East Sale,-3.2,39.4,593.1,Cool
+3860,Toolome,East Sale,-3.2,39.4,593.1,Cool
+3860,Valencia Creek,East Sale,-3.2,39.4,593.1,Cool
+3860,Wrathung,East Sale,-3.2,39.4,593.1,Cool
+3860,Wrixon,East Sale,-3.2,39.4,593.1,Cool
+3862,Cowa,East Sale,-3.2,39.4,593.1,Cool
+3862,Crooked River,East Sale,-3.2,39.4,593.1,Cool
+3862,Dargo,East Sale,-3.2,39.4,593.1,Cool
+3862,Meerlieu,East Sale,-3.2,39.4,593.1,Cool
+3862,Miowera,East Sale,-3.2,39.4,593.1,Cool
+3862,Moorngag,East Sale,-3.2,39.4,593.1,Cool
+3862,Munro,East Sale,-3.2,39.4,593.1,Cool
+3862,Wongungarra,East Sale,-3.2,39.4,593.1,Cool
+3869,Jumbuk,East Sale,-3.2,39.4,593.1,Cool
+3870,Boolarra,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3870,Boolarra South,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3870,Budgeree,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3870,Budgeree East,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3870,Jeeralang Junction,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3871,Allambee,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3871,Allambee Reserve,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3871,Allambee South,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3871,Darlimurla,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3871,Mirboo,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3871,Mirboo North,Morwell (Latrobe Valley Airport),-3.9,40,736.7,Cool
+3874,McLoughlins Beach,Yarram Airport,-3.4,40.2,628.4,Cool
+3874,Woodside,Yarram Airport,-3.4,40.2,628.4,Cool
+3874,Woodside North,Yarram Airport,-3.4,40.2,628.4,Cool
+3874,Woodside Beach,Yarram Airport,-3.4,40.2,628.4,Cool
+3875,Manns Beach,Yarram Airport,-3.4,40.2,628.4,Cool
+3875,Marthavale,Yarram Airport,-3.4,40.2,628.4,Cool
+3875,Melwood,Yarram Airport,-3.4,40.2,628.4,Cool
+3875,Merrijig,Yarram Airport,-3.4,40.2,628.4,Cool
+3875,Mount Taylor,Yarram Airport,-3.4,40.2,628.4,Cool
+3875,Seaspray,Yarram Airport,-3.4,40.2,628.4,Cool
+3875,Walpa,Yarram Airport,-3.4,40.2,628.4,Cool
+3875,Waterholes,Yarram Airport,-3.4,40.2,628.4,Cool
+3875,Wentworth,Yarram Airport,-3.4,40.2,628.4,Cool
+3875,Woodglen,Yarram Airport,-3.4,40.2,628.4,Cool
+3875,Wuk Wuk,Yarram Airport,-3.4,40.2,628.4,Cool
+3875,Wy Yung,Yarram Airport,-3.4,40.2,628.4,Cool
+3878,Swan Reach,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3880,Boole Poole,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3880,Lake Tyers Beach,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3880,Ocean Grange,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3880,Raymond Island,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3885,Mossiface,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3885,Murrindal,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3885,Tabberabbera,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3885,Timbarra,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3885,W Tree,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3885,Wulgulmerang,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3885,Wulgulmerang East,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3885,Wulgulmerang West,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3885,Yalmy,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3887,Lake Tyers,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3887,Nowa Nowa,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3887,Wairewa,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3888,Bonang,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3888,Dedick Valley,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3888,Jarrahmond,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3888,Marlo,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3888,Newmerella,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3888,Orbost,Orbost,0.2,39.6,765.3,Temperate
+3888,Tostaree,Orbost,0.2,39.6,765.3,Temperate
+3888,Tubbut,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3888,Waygara,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3888,Wombat Creek,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3889,Manorina,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3890,Tonghi Creek,Orbost,0.2,39.6,765.3,Temperate
+3891,Maramingo Creek,Orbost,0.2,39.6,765.3,Temperate
+3891,Wallagaraugh,Orbost,0.2,39.6,765.3,Temperate
+3891,Wangarabell,Orbost,0.2,39.6,765.3,Temperate
+3891,Wingan River,Orbost,0.2,39.6,765.3,Temperate
+3891,Wroxham,Orbost,0.2,39.6,765.3,Temperate
+3892,Mallacoota,Mallacoota,2,34.6,937.9,Temperate
+3893,Tamboon,Mallacoota,2,34.6,937.9,Temperate
+3895,Cann River,Orbost,0.2,39.6,765.3,Temperate
+3896,Bindi,Orbost,0.2,39.6,765.3,Temperate
+3896,Nunniong,Orbost,0.2,39.6,765.3,Temperate
+3896,Tongio,Orbost,0.2,39.6,765.3,Temperate
+3898,Anglers Rest,Omeo,-5.3,37.8,670.4,Cool
+3898,Bingo Munjie,Omeo,-5.3,37.8,670.4,Cool
+3898,Omeo,Omeo,-5.3,37.8,670.4,Cool
+3898,Omeo Valley,Omeo,-5.3,37.8,670.4,Cool
+3900,Benambra,Omeo,-5.3,37.8,670.4,Cool
+3902,Johnsonville,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3904,Metung,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3909,Kalimna,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3909,Kalimna West,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3909,Lake Bunga,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3909,Lakes Entrance,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3909,Lake Tyers Beach,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3909,Nungurner,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3909,Nyerimilang,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3909,Toorloo Arm,Bairnsdale Airport,-2.3,39.8,645.1,Cool
+3910,Langwarrin,Cerberus,-2.3,40.4,716.2,Cool
+3911,Langwarrin South,Cerberus,-2.3,40.4,716.2,Cool
+3912,Pearcedale,Cerberus,-2.3,40.4,716.2,Cool
+3913,Tyabb,Cerberus,-2.3,40.4,716.2,Cool
+3915,Tuerong,Cerberus,-2.3,40.4,716.2,Cool
+3916,Merricks,Cerberus,-2.3,40.4,716.2,Cool
+3916,Point Leo,Cerberus,-2.3,40.4,716.2,Cool
+3918,Bittern,Cerberus,-2.3,40.4,716.2,Cool
+3919,Crib Point,Cerberus,-2.3,40.4,716.2,Cool
+3920,Hastings,Cerberus,-2.3,40.4,716.2,Cool
+3921,Balnarring,Cerberus,-2.3,40.4,716.2,Cool
+3921,Balnarring Beach,Cerberus,-2.3,40.4,716.2,Cool
+3922,Cowes,Rhyll,4.8,36.7,699.4,Temperate
+3922,Ventnor,Rhyll,4.8,36.7,699.4,Temperate
+3922,Wimbledon Heights,Rhyll,4.8,36.7,699.4,Temperate
+3923,Newhaven,Rhyll,4.8,36.7,699.4,Temperate
+3925,San Remo,Rhyll,4.8,36.7,699.4,Temperate
+3926,Merricks Beach,Cerberus,-2.3,40.4,716.2,Cool
+3926,Merricks North,Cerberus,-2.3,40.4,716.2,Cool
+3928,Main Ridge,Cerberus,-2.3,40.4,716.2,Cool
+3929,Flinders,Cerberus,-2.3,40.4,716.2,Cool
+3930,Kunyung,Cerberus,-2.3,40.4,716.2,Cool
+3930,Mount Eliza,Cerberus,-2.3,40.4,716.2,Cool
+3931,Mornington,Cerberus,-2.3,40.4,716.2,Cool
+3933,Moorooduc,Cerberus,-2.3,40.4,716.2,Cool
+3934,Mount Martha,Cerberus,-2.3,40.4,716.2,Cool
+3936,Dromana,Cerberus,-2.3,40.4,716.2,Cool
+3937,Red Hill,Cerberus,-2.3,40.4,716.2,Cool
+3937,Red Hill South,Cerberus,-2.3,40.4,716.2,Cool
+3938,McCrae,Cerberus,-2.3,40.4,716.2,Cool
+3939,Boneo,Cerberus,-2.3,40.4,716.2,Cool
+3940,Rosebud,Cerberus,-2.3,40.4,716.2,Cool
+3940,Rosebud West,Cerberus,-2.3,40.4,716.2,Cool
+3941,Rye,Cerberus,-2.3,40.4,716.2,Cool
+3941,Tootgarook,Cerberus,-2.3,40.4,716.2,Cool
+3942,Blairgowrie,Cerberus,-2.3,40.4,716.2,Cool
+3943,Sorrento,Cerberus,-2.3,40.4,716.2,Cool
+3944,Portsea,Cerberus,-2.3,40.4,716.2,Cool
+3945,Jeetho,Wonthaggi,1,38.3,939.3,Temperate
+3945,Krowera,Wonthaggi,1,38.3,939.3,Temperate
+3945,Woodleigh,Wonthaggi,1,38.3,939.3,Temperate
+3950,Korumburra,Pound Creek,-3.1,39.5,845.8,Cool
+3950,Korumburra South,Pound Creek,-3.1,39.5,845.8,Cool
+3950,Whitelaw,Pound Creek,-3.1,39.5,845.8,Cool
+3951,Jumbunna,Pound Creek,-3.1,39.5,845.8,Cool
+3951,Kardella,Pound Creek,-3.1,39.5,845.8,Cool
+3951,Kongwak,Pound Creek,-3.1,39.5,845.8,Cool
+3951,Moyarra,Pound Creek,-3.1,39.5,845.8,Cool
+3951,Outtrim,Pound Creek,-3.1,39.5,845.8,Cool
+3951,Ranceby,Pound Creek,-3.1,39.5,845.8,Cool
+3953,Booel,Pound Creek,-3.1,39.5,845.8,Cool
+3953,Koorooman,Pound Creek,-3.1,39.5,845.8,Cool
+3953,Leongatha,Pound Creek,-3.1,39.5,845.8,Cool
+3953,Leongatha North,Pound Creek,-3.1,39.5,845.8,Cool
+3953,Leongatha South,Pound Creek,-3.1,39.5,845.8,Cool
+3953,Mardan,Pound Creek,-3.1,39.5,845.8,Cool
+3953,Mount Eccles,Pound Creek,-3.1,39.5,845.8,Cool
+3953,Mount Eccles South,Pound Creek,-3.1,39.5,845.8,Cool
+3953,Trida,Pound Creek,-3.1,39.5,845.8,Cool
+3953,Wild Dog Valley,Pound Creek,-3.1,39.5,845.8,Cool
+3953,Wooreen,Pound Creek,-3.1,39.5,845.8,Cool
+3954,Koonwarra,Pound Creek,-3.1,39.5,845.8,Cool
+3956,Meeniyan,Pound Creek,-3.1,39.5,845.8,Cool
+3956,Middle Tarwin,Pound Creek,-3.1,39.5,845.8,Cool
+3956,Venus Bay,Pound Creek,-3.1,39.5,845.8,Cool
+3956,Walkerville,Pound Creek,-3.1,39.5,845.8,Cool
+3956,Walkerville North,Pound Creek,-3.1,39.5,845.8,Cool
+3956,Walkerville South,Pound Creek,-3.1,39.5,845.8,Cool
+3959,Waratah Bay,Pound Creek,-3.1,39.5,845.8,Cool
+3960,Boolarong,Pound Creek,-3.1,39.5,845.8,Cool
+3960,Mount Best,Pound Creek,-3.1,39.5,845.8,Cool
+3960,Tidal River,Pound Creek,-3.1,39.5,845.8,Cool
+3960,Wilsons Promontory,Wilsons Promontory Lighthouse,6,35.3,1057.5,Sub-tropical
+3960,Wonga,Pound Creek,-3.1,39.5,845.8,Cool
+3960,Woorarra West,Pound Creek,-3.1,39.5,845.8,Cool
+3960,Yanakie,Pound Creek,-3.1,39.5,845.8,Cool
+3962,Toora,Pound Creek,-3.1,39.5,845.8,Cool
+3962,Toora North,Pound Creek,-3.1,39.5,845.8,Cool
+3962,Wonyip,Pound Creek,-3.1,39.5,845.8,Cool
+3962,Woorarra East,Pound Creek,-3.1,39.5,845.8,Cool
+3964,Port Franklin,Pound Creek,-3.1,39.5,845.8,Cool
+3965,Port Welshpool,Pound Creek,-3.1,39.5,845.8,Cool
+3966,Binginwarri,Pound Creek,-3.1,39.5,845.8,Cool
+3966,Welshpool,Pound Creek,-3.1,39.5,845.8,Cool
+3971,Alberton,Yarram Airport,-3.4,40.2,628.4,Cool
+3971,Alberton West,Yarram Airport,-3.4,40.2,628.4,Cool
+3971,Langsborough,Yarram Airport,-3.4,40.2,628.4,Cool
+3971,Macks Creek,Yarram Airport,-3.4,40.2,628.4,Cool
+3971,Madalya,Yarram Airport,-3.4,40.2,628.4,Cool
+3971,Manns Beach,Yarram Airport,-3.4,40.2,628.4,Cool
+3971,Port Albert,Yarram Airport,-3.4,40.2,628.4,Cool
+3971,Won Wron,Yarram Airport,-3.4,40.2,628.4,Cool
+3971,Yarram,Yarram Airport,-3.4,40.2,628.4,Cool
+3975,Lyndhurst,Moorabbin Airport,-0.7,41,704.5,Temperate
+3975,Lynbrook,Moorabbin Airport,-0.7,41,704.5,Temperate
+3976,Hampton Park,Moorabbin Airport,-0.7,41,704.5,Temperate
+3977,Cranbourne,Moorabbin Airport,-0.7,41,704.5,Temperate
+3977,Cranbourne East,Moorabbin Airport,-0.7,41,704.5,Temperate
+3977,Cranbourne North,Moorabbin Airport,-0.7,41,704.5,Temperate
+3977,Cranbourne South,Moorabbin Airport,-0.7,41,704.5,Temperate
+3977,Cranbourne West,Moorabbin Airport,-0.7,41,704.5,Temperate
+3977,Junction Village,Moorabbin Airport,-0.7,41,704.5,Temperate
+3978,Clyde,Moorabbin Airport,-0.7,41,704.5,Temperate
+3978,Clyde North,Moorabbin Airport,-0.7,41,704.5,Temperate
+3979,Almurta,Pound Creek,-3.1,39.5,845.8,Cool
+3979,Kernot,Pound Creek,-3.1,39.5,845.8,Cool
+3980,Blind Bight,Cerberus,-2.3,40.4,716.2,Cool
+3980,Tooradin,Cerberus,-2.3,40.4,716.2,Cool
+3980,Warneet,Cerberus,-2.3,40.4,716.2,Cool
+3981,Koo Wee Rup,Cerberus,-2.3,40.4,716.2,Cool
+3981,Koo Wee Rup North,Cerberus,-2.3,40.4,716.2,Cool
+3981,Yannathan,Pound Creek,-3.1,39.5,845.8,Cool
+3984,Adams Estate,Pound Creek,-3.1,39.5,845.8,Cool
+3984,Jam Jerrup,Pound Creek,-3.1,39.5,845.8,Cool
+3984,Lang Lang,Pound Creek,-3.1,39.5,845.8,Cool
+3984,Lang Lang East,Pound Creek,-3.1,39.5,845.8,Cool
+3984,Monomeith,Pound Creek,-3.1,39.5,845.8,Cool
+3984,Queensferry,Pound Creek,-3.1,39.5,845.8,Cool
+3984,The Gurdies,Pound Creek,-3.1,39.5,845.8,Cool
+3987,Nyora,Pound Creek,-3.1,39.5,845.8,Cool
+3988,Poowong,Pound Creek,-3.1,39.5,845.8,Cool
+3988,Poowong East,Pound Creek,-3.1,39.5,845.8,Cool
+3988,Poowong North,Pound Creek,-3.1,39.5,845.8,Cool
+3990,Bass,Pound Creek,-3.1,39.5,845.8,Cool
+3991,Dalyston,Pound Creek,-3.1,39.5,845.8,Cool
+3992,West Creek,Pound Creek,-3.1,39.5,845.8,Cool
+3995,Anderson,Pound Creek,-3.1,39.5,845.8,Cool
+3995,Bass,Pound Creek,-3.1,39.5,845.8,Cool
+3995,Cape Paterson,Pound Creek,-3.1,39.5,845.8,Cool
+3995,Inverloch,Pound Creek,-3.1,39.5,845.8,Cool
+3995,Kilcunda,Pound Creek,-3.1,39.5,845.8,Cool
+3995,Larca Creek,Pound Creek,-3.1,39.5,845.8,Cool
+3995,North Wonthaggi,Pound Creek,-3.1,39.5,845.8,Cool
+3995,Wattle Bank,Pound Creek,-3.1,39.5,845.8,Cool
+3995,Wonthaggi,Pound Creek,-3.1,39.5,845.8,Cool
+3996,Pound Creek,Pound Creek,-3.1,39.5,845.8,Cool
+8000,Melbourne PO Boxes,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+8006,ABeckett Street PO Boxes,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate
+8999,Melbourne,Melbourne (Olympic Park),1.6,39.8,578.3,Temperate

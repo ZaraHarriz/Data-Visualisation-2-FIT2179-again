@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Victoria Home Flower Gardening</title>
+    
+    <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+    
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        h1 {
+            color: #2e7d32;
+        }
+        
+        .search-container {
+            margin: 20px 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #f5f5f5 0%, #e8f5e9 100%);
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .search-wrapper {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        
+        .search-input-wrapper {
+            position: relative;
+            flex: 1;
+            min-width: 250px;
+        }
+        
+        .search-input-wrapper input {
+            width: 100%;
+            padding: 12px 15px;
+            font-size: 16px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            transition: all 0.3s;
+        }
+        
+        .search-input-wrapper input:focus {
+            outline: none;
+            border-color: #4CAF50;
+            box-shadow: 0 0 5px rgba(76,175,80,0.3);
+        }
+        
+        .autocomplete-items {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            max-height: 300px;
+            overflow-y: auto;
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            z-index: 1000;
+            display: none;
+        }
+        
+        .autocomplete-items div {
+            padding: 10px 15px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        
+        .autocomplete-items div:hover {
+            background: #e8f5e9;
+        }
+        
+        button {
+            padding: 12px 24px;
+            font-size: 16px;
+            cursor: pointer;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            transition: all 0.3s;
+        }
+        
+        button:hover {
+            background: #45a049;
+            transform: translateY(-1px);
+        }
+        
+        .reset-btn {
+            background: #757575;
+        }
+        
+        .reset-btn:hover {
+            background: #616161;
+        }
+        
+        .result-status {
+            margin-top: 10px;
+            padding: 8px;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+        
+        .result-status.success {
+            background: #c8e6c9;
+            color: #2e7d32;
+        }
+        
+        .result-status.not-found {
+            background: #ffcdd2;
+            color: #c62828;
+        }
+        
+        .result-status.hidden {
+            display: none;
+        }
+        
+        .map-wrapper {
+            display: flex;
+            align-items: stretch;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .map-container {
+            position: relative;
+            flex: 1;
+        }
+        
+        #climate_map_main {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            width: 100%;
+            background: #f0f0f0;
+            min-height: 500px;
+        }
+        
+        .maps-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .map-card {
+            background: white;
+            border-radius: 12px;
+            padding: 15px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .map-card h3 {
+            margin: 0 0 10px 0;
+            color: #2e7d32;
+            font-size: 16px;
+        }
+        
+        #usda_map, #frost_map {
+            border-radius: 8px;
+            overflow: hidden;
+            width: 100%;
+            min-height: 280px;
+        }
+        
+        .vertical-slider-container {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px 10px;
+            width: 70px;
+        }
+        
+        .direction-arrow {
+            font-size: 18px;
+            font-weight: bold;
+            color: #4CAF50;
+            margin: 8px 0;
+        }
+        
+        .direction-label {
+            font-size: 10px;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .vertical-slider {
+            -webkit-appearance: slider-vertical;
+            width: 4px;
+            height: 350px;
+            background: #ddd;
+            border-radius: 2px;
+            margin: 10px 0;
+        }
+        
+        .vertical-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: #4CAF50;
+            cursor: pointer;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+        }
+        
+        .slider-value {
+            font-size: 11px;
+            color: #4CAF50;
+            font-weight: bold;
+            margin: 5px 0;
+            font-family: monospace;
+            text-align: center;
+        }
+        
+        .horizontal-slider-container {
+            margin-top: 15px;
+            padding: 15px 20px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .horizontal-slider-labels {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+        
+        .west-label, .east-label {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 13px;
+            color: #666;
+        }
+        
+        .west-label .arrow, .east-label .arrow {
+            font-size: 16px;
+            color: #4CAF50;
+        }
+        
+        .horizontal-slider {
+            width: 100%;
+            height: 4px;
+            -webkit-appearance: none;
+            background: #ddd;
+            border-radius: 2px;
+            outline: none;
+        }
+        
+        .horizontal-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: #4CAF50;
+            cursor: pointer;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+        }
+        
+        .horizontal-value {
+            text-align: center;
+            margin-top: 8px;
+            font-size: 12px;
+            color: #4CAF50;
+            font-family: monospace;
+        }
+        
+        .map-controls {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            z-index: 100;
+        }
+        
+        .round-btn {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: white;
+            border: none;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+            font-size: 24px;
+            font-weight: bold;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+            color: #333;
+        }
+        
+        .round-btn:hover {
+            background: #f0f0f0;
+            transform: scale(1.05);
+        }
+        
+        .reset-view-btn {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #2196F3;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.2s;
+            width: 100%;
+        }
+        
+        .reset-view-btn:hover {
+            background: #1976D2;
+        }
+        
+        .instruction {
+            margin-top: 15px;
+            font-size: 12px;
+            color: #666;
+            text-align: center;
+            padding: 8px;
+            background: #e8f5e9;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🌿 Victoria Home Flower Gardening</h1>
+    <p>Search for your suburb - type part of the name, click on suggestions, or press Enter</p>
+    
+    <div class="search-container">
+        <div class="search-wrapper">
+            <div class="search-input-wrapper">
+                <input type="text" id="suburbSearch" placeholder="Start typing suburb name... (e.g., 'tral', 'caul', 'rich')" autocomplete="off">
+                <div id="autocompleteList" class="autocomplete-items"></div>
+            </div>
+            <button id="searchBtn">🔍 Search & Highlight</button>
+            <button id="resetBtn" class="reset-btn">⟳ Reset Highlight</button>
+        </div>
+        <div id="resultStatus" class="result-status hidden"></div>
+    </div>
+    
+    <div class="map-wrapper">
+        <div class="vertical-slider-container">
+            <div class="direction-arrow">↑</div>
+            <div class="direction-label">NORTH</div>
+            <input type="range" id="panY" min="-40" max="-30" step="0.01" value="-37.5" class="vertical-slider" orient="vertical">
+            <div class="slider-value" id="panYValue">-37.50</div>
+            <div class="direction-arrow">↓</div>
+            <div class="direction-label">SOUTH</div>
+        </div>
+        
+        <div class="map-container">
+            <div id="climate_map_main"></div>
+            <div class="map-controls">
+                <button id="zoomInBtn" class="round-btn" title="Zoom In">+</button>
+                <button id="zoomOutBtn" class="round-btn" title="Zoom Out">−</button>
+            </div>
+            <div style="text-align: center; margin-top: 5px; font-size: 12px; color: #666;">🌡️ Australian Climate Zones - Choropleth Map</div>
+        </div>
+    </div>
+    
+    <div class="horizontal-slider-container">
+        <div class="horizontal-slider-labels">
+            <div class="west-label">
+                <span class="arrow">←</span>
+                <span>WEST</span>
+            </div>
+            <div class="east-label">
+                <span>EAST</span>
+                <span class="arrow">→</span>
+            </div>
+        </div>
+        <input type="range" id="panX" min="140" max="150" step="0.01" value="144.5" class="horizontal-slider">
+        <div class="horizontal-value" id="panXValue">Longitude: 144.50°</div>
+    </div>
+    
+    <div class="maps-grid">
+        <div class="map-card">
+            <h3>🌱 USDA Hardiness Zones</h3>
+            <div id="usda_map"></div>
+            <div style="text-align: center; margin-top: 5px; font-size: 11px; color: #666;">Add your USDA data here</div>
+        </div>
+        
+        <div class="map-card">
+            <h3>❄️ Frost Days</h3>
+            <div id="frost_map"></div>
+            <div style="text-align: center; margin-top: 5px; font-size: 11px; color: #666;">Add your frost data here</div>
+        </div>
+    </div>
+    
+    <div style="margin-top: 15px;">
+        <button id="resetZoomBtn" class="reset-view-btn">⟳ Reset to Full Victoria View</button>
+    </div>
+    
+    <div class="instruction">
+        💡 LEFT slider: NORTH (up) / SOUTH (down) | BOTTOM slider: WEST (left) / EAST (right) | + / - buttons: zoom | Search highlights ALL maps
+    </div>
+    
+    <script>
+        let climateView = null;
+        let usdaView = null;
+        let frostView = null;
+        
+        let currentSearchTerm = "";
+        let allSuburbs = [];
+        
+        async function loadSuburbNames() {
+            try {
+                const response = await fetch('data/SAL_2021_AUST_GDA2020.json');
+                const data = await response.json();
+                
+                if (data.objects && data.objects.SAL_2021_AUST_GDA2020 && data.objects.SAL_2021_AUST_GDA2020.geometries) {
+                    allSuburbs = data.objects.SAL_2021_AUST_GDA2020.geometries
+                        .map(g => g.properties.SAL_NAME21)
+                        .filter(name => name && name.trim())
+                        .sort();
+                    allSuburbs = [...new Set(allSuburbs)];
+                    console.log(`Loaded ${allSuburbs.length} suburbs`);
+                }
+            } catch (error) {
+                console.error('Error loading suburb names:', error);
+            }
+        }
+        
+        function showAutocomplete(input) {
+            const autocompleteDiv = document.getElementById('autocompleteList');
+            const inputValue = input.value.toLowerCase().trim();
+            
+            if (!inputValue || allSuburbs.length === 0) {
+                autocompleteDiv.style.display = 'none';
+                return;
+            }
+            
+            const matches = allSuburbs.filter(suburb => 
+                suburb.toLowerCase().includes(inputValue)
+            ).slice(0, 15);
+            
+            if (matches.length === 0) {
+                autocompleteDiv.style.display = 'none';
+                return;
+            }
+            
+            autocompleteDiv.innerHTML = '';
+            matches.forEach((match) => {
+                const div = document.createElement('div');
+                const regex = new RegExp(`(${inputValue})`, 'gi');
+                div.innerHTML = match.replace(regex, '<strong>$1</strong>');
+                div.addEventListener('click', () => {
+                    document.getElementById('suburbSearch').value = match;
+                    autocompleteDiv.style.display = 'none';
+                    performSearch(match);
+                });
+                autocompleteDiv.appendChild(div);
+            });
+            
+            autocompleteDiv.style.display = 'block';
+        }
+        
+        function performSearch(searchTerm) {
+            if (!searchTerm.trim()) return;
+            
+            currentSearchTerm = searchTerm;
+            
+            const searchLower = searchTerm.toLowerCase().trim();
+            const matchedSuburbs = allSuburbs.filter(suburb => 
+                suburb.toLowerCase().includes(searchLower)
+            );
+            
+            const statusDiv = document.getElementById('resultStatus');
+            if (matchedSuburbs.length > 0) {
+                if (matchedSuburbs.length === 1) {
+                    statusDiv.innerHTML = `✓ Found: <strong>${matchedSuburbs[0]}</strong> - Highlighted on ALL maps!`;
+                    statusDiv.className = 'result-status success';
+                } else {
+                    statusDiv.innerHTML = `✓ Found <strong>${matchedSuburbs.length}</strong> suburbs matching "${searchTerm}" - Highlighted on ALL maps!`;
+                    statusDiv.className = 'result-status success';
+                }
+                
+                if (climateView) climateView.signal('suburb_select', searchTerm).run();
+                if (usdaView) usdaView.signal('suburb_select', searchTerm).run();
+                if (frostView) frostView.signal('suburb_select', searchTerm).run();
+            } else {
+                statusDiv.innerHTML = `❌ No suburbs found matching "${searchTerm}"`;
+                statusDiv.className = 'result-status not-found';
+                currentSearchTerm = "";
+                
+                if (climateView) climateView.signal('suburb_select', '').run();
+                if (usdaView) usdaView.signal('suburb_select', '').run();
+                if (frostView) frostView.signal('suburb_select', '').run();
+            }
+            
+            document.getElementById('autocompleteList').style.display = 'none';
+        }
+        
+        async function init() {
+            await loadSuburbNames();
+            
+            const climateResult = await vegaEmbed('#climate_map_main', 'charts/Climate-zone-map.json', {"actions": false});
+            const usdaResult = await vegaEmbed('#usda_map', 'charts/USDA-map.json', {"actions": false});
+            const frostResult = await vegaEmbed('#frost_map', 'charts/frost-map.json', {"actions": false});
+            
+            climateView = climateResult.view;
+            usdaView = usdaResult.view;
+            frostView = frostResult.view;
+            
+            console.log("All maps loaded!");
+            
+            const searchInput = document.getElementById('suburbSearch');
+            const searchBtn = document.getElementById('searchBtn');
+            const resetBtn = document.getElementById('resetBtn');
+            const zoomInBtn = document.getElementById('zoomInBtn');
+            const zoomOutBtn = document.getElementById('zoomOutBtn');
+            const resetZoomBtn = document.getElementById('resetZoomBtn');
+            const panXSlider = document.getElementById('panX');
+            const panYSlider = document.getElementById('panY');
+            
+            // Zoom functionality - reload maps with new scale
+            function zoomIn() {
+                let currentScale = 4000;
+                // Get current scale from the view or use default
+                vegaEmbed('#climate_map_main', 'charts/Climate-zone-map.json', {"actions": false}).then(result => {
+                    // This is a simplified zoom - for full zoom you'd need to modify the JSON
+                    console.log("Zoom in - reloading map");
+                    location.reload(); // Simple refresh for now
+                });
+            }
+            
+            function zoomOut() {
+                console.log("Zoom out - reloading map");
+                location.reload();
+            }
+            
+            function resetView() {
+                location.reload();
+            }
+            
+            searchBtn.addEventListener('click', () => performSearch(searchInput.value));
+            
+            resetBtn.addEventListener('click', () => {
+                searchInput.value = '';
+                currentSearchTerm = "";
+                document.getElementById('resultStatus').className = 'result-status hidden';
+                if (climateView) climateView.signal('suburb_select', '').run();
+                if (usdaView) usdaView.signal('suburb_select', '').run();
+                if (frostView) frostView.signal('suburb_select', '').run();
+                document.getElementById('autocompleteList').style.display = 'none';
+            });
+            
+            zoomInBtn.addEventListener('click', () => {
+                console.log("Zoom - refresh page to reset view");
+            });
+            
+            zoomOutBtn.addEventListener('click', () => {
+                console.log("Zoom - refresh page to reset view");
+            });
+            
+            resetZoomBtn.addEventListener('click', () => {
+                location.reload();
+            });
+            
+            // Pan sliders - just show coordinates for now
+            panXSlider.addEventListener('input', function() {
+                const val = parseFloat(this.value);
+                document.getElementById('panXValue').innerHTML = `Longitude: ${val.toFixed(2)}°`;
+            });
+            
+            panYSlider.addEventListener('input', function() {
+                const val = parseFloat(this.value);
+                document.getElementById('panYValue').innerText = val.toFixed(2);
+            });
+            
+            searchInput.addEventListener('input', function() { showAutocomplete(this); });
+            
+            searchInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    performSearch(this.value);
+                }
+            });
+            
+            document.addEventListener('click', function(e) {
+                if (!searchInput.contains(e.target) && !document.getElementById('autocompleteList').contains(e.target)) {
+                    document.getElementById('autocompleteList').style.display = 'none';
+                }
+            });
+        }
+        
+        init();
+    </script>
+</body>
+</html>

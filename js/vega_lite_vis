@@ -1,0 +1,216 @@
+// Based on Week 9-10 studio - loading and synchronizing multiple maps
+
+let allSuburbs = [];
+let currentSearchTerm = "";
+
+// Shared state for all maps
+let sharedState = {
+    centerLon: 144.5,
+    centerLat: -37.5,
+    scale: 4000,
+    searchTerm: ""
+};
+
+// Store all map views
+let mapViews = {
+    climate: null,
+    usda: null,
+    frost: null
+};
+
+// Load suburb names for autocomplete
+async function loadSuburbNames() {
+    try {
+        const response = await fetch('../data/SAL_2021_AUST_GDA2020.json');
+        const data = await response.json();
+        
+        if (data.objects && data.objects.SAL_2021_AUST_GDA2020 && data.objects.SAL_2021_AUST_GDA2020.geometries) {
+            const geometries = data.objects.SAL_2021_AUST_GDA2020.geometries;
+            allSuburbs = geometries
+                .map(g => g.properties.SAL_NAME21)
+                .filter(name => name && name.trim())
+                .sort();
+            allSuburbs = [...new Set(allSuburbs)];
+            console.log(`Loaded ${allSuburbs.length} suburbs`);
+        }
+    } catch (error) {
+        console.error('Error loading suburb names:', error);
+    }
+}
+
+// Update all maps with current shared state
+async function updateAllMaps() {
+    for (let key in mapViews) {
+        if (mapViews[key]) {
+            await mapViews[key].signal('shared_center_lon', sharedState.centerLon).run();
+            await mapViews[key].signal('shared_center_lat', sharedState.centerLat).run();
+            await mapViews[key].signal('shared_scale', sharedState.scale).run();
+            await mapViews[key].signal('suburb_select', sharedState.searchTerm).run();
+        }
+    }
+}
+
+// Zoom functions
+function zoomIn() {
+    sharedState.scale = sharedState.scale * 2;
+    if (sharedState.scale > 80000) sharedState.scale = 80000;
+    updateAllMaps();
+}
+
+function zoomOut() {
+    sharedState.scale = sharedState.scale / 2;
+    if (sharedState.scale < 1000) sharedState.scale = 1000;
+    updateAllMaps();
+}
+
+function resetView() {
+    sharedState.scale = 4000;
+    sharedState.centerLon = 144.5;
+    sharedState.centerLat = -37.5;
+    document.getElementById('panX').value = sharedState.centerLon;
+    document.getElementById('panY').value = sharedState.centerLat;
+    document.getElementById('panXValue').innerHTML = `Longitude: ${sharedState.centerLon.toFixed(2)}°`;
+    document.getElementById('panYValue').innerText = sharedState.centerLat.toFixed(2);
+    updateAllMaps();
+}
+
+function panMap() {
+    const newLon = parseFloat(document.getElementById('panX').value);
+    const newLat = parseFloat(document.getElementById('panY').value);
+    sharedState.centerLon = newLon;
+    sharedState.centerLat = newLat;
+    document.getElementById('panXValue').innerHTML = `Longitude: ${newLon.toFixed(2)}°`;
+    document.getElementById('panYValue').innerText = newLat.toFixed(2);
+    updateAllMaps();
+}
+
+function performSearch(searchTerm) {
+    if (!searchTerm.trim()) return;
+    
+    const searchLower = searchTerm.toLowerCase().trim();
+    const matchedSuburbs = allSuburbs.filter(suburb => 
+        suburb.toLowerCase().includes(searchLower)
+    );
+    
+    const statusDiv = document.getElementById('resultStatus');
+    if (matchedSuburbs.length > 0) {
+        if (matchedSuburbs.length === 1) {
+            statusDiv.innerHTML = `✓ Found: <strong>${matchedSuburbs[0]}</strong> - Highlighted on ALL maps!`;
+            statusDiv.className = 'result-status success';
+        } else {
+            statusDiv.innerHTML = `✓ Found <strong>${matchedSuburbs.length}</strong> suburbs matching "${searchTerm}" - Highlighted on ALL maps!`;
+            statusDiv.className = 'result-status success';
+        }
+        sharedState.searchTerm = searchTerm;
+        updateAllMaps();
+    } else {
+        statusDiv.innerHTML = `❌ No suburbs found matching "${searchTerm}"`;
+        statusDiv.className = 'result-status not-found';
+        sharedState.searchTerm = "";
+        updateAllMaps();
+    }
+    
+    document.getElementById('autocompleteList').style.display = 'none';
+}
+
+function showAutocomplete(input) {
+    const autocompleteDiv = document.getElementById('autocompleteList');
+    const inputValue = input.value.toLowerCase().trim();
+    
+    if (!inputValue || allSuburbs.length === 0) {
+        autocompleteDiv.style.display = 'none';
+        return;
+    }
+    
+    const matches = allSuburbs.filter(suburb => 
+        suburb.toLowerCase().includes(inputValue)
+    ).slice(0, 15);
+    
+    if (matches.length === 0) {
+        autocompleteDiv.style.display = 'none';
+        return;
+    }
+    
+    autocompleteDiv.innerHTML = '';
+    matches.forEach((match) => {
+        const div = document.createElement('div');
+        const regex = new RegExp(`(${inputValue})`, 'gi');
+        div.innerHTML = match.replace(regex, '<strong>$1</strong>');
+        div.addEventListener('click', () => {
+            document.getElementById('suburbSearch').value = match;
+            autocompleteDiv.style.display = 'none';
+            performSearch(match);
+        });
+        autocompleteDiv.appendChild(div);
+    });
+    
+    autocompleteDiv.style.display = 'block';
+}
+
+// Initialize all maps
+async function init() {
+    await loadSuburbNames();
+    
+    // Load all maps from their JSON files
+    const climateResult = await vegaEmbed('#climate_map_main', '../charts/climate-map.json', {"actions": false});
+    const usdaResult = await vegaEmbed('#usda_map', '../charts/usda-map.json', {"actions": false});
+    const frostResult = await vegaEmbed('#frost_map', '../charts/frost-map.json', {"actions": false});
+    
+    mapViews.climate = climateResult.view;
+    mapViews.usda = usdaResult.view;
+    mapViews.frost = frostResult.view;
+    
+    console.log("All maps loaded successfully!");
+    
+    // Set initial shared state on all maps
+    await updateAllMaps();
+    
+    // Setup event listeners
+    const searchInput = document.getElementById('suburbSearch');
+    const searchBtn = document.getElementById('searchBtn');
+    const resetBtn = document.getElementById('resetBtn');
+    const zoomInBtn = document.getElementById('zoomInBtn');
+    const zoomOutBtn = document.getElementById('zoomOutBtn');
+    const resetZoomBtn = document.getElementById('resetZoomBtn');
+    const panXSlider = document.getElementById('panX');
+    const panYSlider = document.getElementById('panY');
+    
+    searchBtn.addEventListener('click', () => {
+        performSearch(searchInput.value);
+    });
+    
+    resetBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        sharedState.searchTerm = "";
+        document.getElementById('resultStatus').className = 'result-status hidden';
+        updateAllMaps();
+        document.getElementById('autocompleteList').style.display = 'none';
+    });
+    
+    zoomInBtn.addEventListener('click', zoomIn);
+    zoomOutBtn.addEventListener('click', zoomOut);
+    resetZoomBtn.addEventListener('click', resetView);
+    
+    panXSlider.addEventListener('input', panMap);
+    panYSlider.addEventListener('input', panMap);
+    
+    searchInput.addEventListener('input', function() {
+        showAutocomplete(this);
+    });
+    
+    searchInput.addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') {
+            e.preventDefault();
+            performSearch(this.value);
+        }
+    });
+    
+    document.addEventListener('click', function(e) {
+        if (!searchInput.contains(e.target) && !document.getElementById('autocompleteList').contains(e.target)) {
+            document.getElementById('autocompleteList').style.display = 'none';
+        }
+    });
+}
+
+// Start everything
+init();

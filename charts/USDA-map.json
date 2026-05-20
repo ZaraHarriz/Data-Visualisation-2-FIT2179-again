@@ -1,0 +1,56 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "USDA Hardiness Zones",
+  "width": "container",
+  "height": 280,
+  "projection": {
+    "type": "mercator",
+    "center": [144.5, -37.5],
+    "scale": 4000
+  },
+  "params": [
+    {
+      "name": "suburb_select",
+      "value": "",
+      "bind": {"input": "hidden"}
+    }
+  ],
+  "data": {
+    "url": "../data/SAL_2021_AUST_GDA2020.json",
+    "format": {
+      "type": "topojson",
+      "feature": "SAL_2021_AUST_GDA2020"
+    }
+  },
+  "transform": [
+    {
+      "calculate": "lower(datum.properties.SAL_NAME21)",
+      "as": "suburb_lower"
+    },
+    {
+      "calculate": "lower(suburb_select)",
+      "as": "search_lower"
+    },
+    {
+      "calculate": "indexof(datum.suburb_lower, datum.search_lower) >= 0 && datum.search_lower != ''",
+      "as": "is_selected"
+    }
+  ],
+  "mark": {
+    "type": "geoshape",
+    "stroke": "#555",
+    "strokeWidth": 0.3
+  },
+  "encoding": {
+    "fill": {
+      "condition": {
+        "test": "datum.is_selected == true",
+        "value": "#ff9800"
+      },
+      "value": "#c8e6c9"
+    },
+    "tooltip": [
+      {"field": "properties.SAL_NAME21", "type": "nominal", "title": "Suburb"}
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": "Australian Climate Zones",
+  "width": "container",
+  "height": 500,
+  "projection": {
+    "type": "mercator",
+    "center": [144.5, -37.5],
+    "scale": 4000
+  },
+  "params": [
+    {
+      "name": "suburb_select",
+      "value": "",
+      "bind": {"input": "hidden"}
+    }
+  ],
+  "layer": [
+    {
+      "data": {
+        "url": "../data/SAL_2021_AUST_GDA2020.json",
+        "format": {
+          "type": "topojson",
+          "feature": "SAL_2021_AUST_GDA2020"
+        }
+      },
+      "mark": {
+        "type": "geoshape",
+        "fill": "lightgray",
+        "stroke": "white",
+        "strokeWidth": 0.5
+      }
+    },
+    {
+      "data": {
+        "url": "../data/SAL_2021_AUST_GDA2020.json",
+        "format": {
+          "type": "topojson",
+          "feature": "SAL_2021_AUST_GDA2020"
+        }
+      },
+      "transform": [
+        {
+          "lookup": "properties.SAL_NAME21",
+          "from": {
+            "data": {
+              "url": "../data/Vic_Temp.csv"
+            },
+            "key": "suburb_name",
+            "fields": ["climate_zone", "min_temp_c", "max_temp_c", "long_term_avg_annual_rainfall_mm"]
+          }
+        },
+        {
+          "calculate": "lower(datum.properties.SAL_NAME21)",
+          "as": "suburb_lower"
+        },
+        {
+          "calculate": "lower(suburb_select)",
+          "as": "search_lower"
+        },
+        {
+          "calculate": "indexof(datum.suburb_lower, datum.search_lower) >= 0 && datum.search_lower != ''",
+          "as": "is_selected"
+        }
+      ],
+      "mark": {
+        "type": "geoshape",
+        "stroke": "#555",
+        "strokeWidth": 0.3
+      },
+      "encoding": {
+        "fill": {
+          "condition": {
+            "test": "datum.is_selected == true",
+            "value": "#ff9800"
+          },
+          "field": "climate_zone",
+          "type": "nominal",
+          "scale": {
+            "domain": ["Sub-tropical", "Temperate", "Cool", "Arid"],
+            "range": ["#99cc99", "#ffd3b6", "#a8e6cf", "#ffaaa5"]
+          },
+          "title": "Climate Zone"
+        },
+        "strokeWidth": {
+          "condition": {
+            "test": "datum.is_selected == true",
+            "value": 2
+          },
+          "value": 0.3
+        },
+        "tooltip": [
+          {"field": "properties.SAL_NAME21", "type": "nominal", "title": "Suburb"},
+          {"field": "climate_zone", "type": "nominal", "title": "Climate Zone"},
+          {"field": "min_temp_c", "type": "quantitative", "title": "Min Temp (°C)", "format": ".1f"},
+          {"field": "max_temp_c", "type": "quantitative", "title": "Max Temp (°C)", "format": ".1f"},
+          {"field": "long_term_avg_annual_rainfall_mm", "type": "quantitative", "title": "Rainfall (mm)", "format": ".0f"}
+        ]
+      }
+    }
+  ]
+}
